@@ -7,7 +7,8 @@ A structured collection of Verilog HDL lab assignments covering combinational, s
 verilog-systemverilog-portfolio/
 ├── README.md
 ├── assignment-1/
-└── assignment-2/
+├── assignment-2/
+└── assignment-3/
 ```
 
 ## Assignments
@@ -15,6 +16,7 @@ verilog-systemverilog-portfolio/
 | :--- | :--- | :--- | :--- |
 | Assignment 1 | Dataflow Modeling & Operators | MUX, DEMUX, Logic Gates, Half/Full Adder & Subtractor, 4-bit Adder, 8x1/64x1 MUX, Shift, Equality & Relational Comparators | [assignment-1](assignment-1/README.md) |
 | Assignment 2 | Behavioural Modeling — Combinational Circuits | Logic Gates, 2:1 MUX, Half Adder, Full Adder, 2:4 Decoder, 4:1 MUX, 4-bit Comparator | [assignment-2](assignment-2/README.md) |
+| Assignment 3 | Gate-Level & Dataflow Modeling | Gate-Level Logic Gates & 2:1 MUX; Dataflow Half Adder, 2:1 MUX, 2:4 Decoder, 1-bit Comparator, 4:1 MUX | [assignment-3](assignment-3/README.md) |
 
 ## Tools Used
 - **Language:** Verilog HDL

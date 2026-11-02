@@ -9,7 +9,8 @@ verilog-systemverilog-portfolio/
 ├── assignment-1/
 ├── assignment-2/
 ├── assignment-3/
-└── assignment-4/
+├── assignment-4/
+└── assignment-5/
 ```
 
 ## Assignments
@@ -19,6 +20,7 @@ verilog-systemverilog-portfolio/
 | Assignment 2 | Behavioural Modeling — Combinational Circuits | Logic Gates, 2:1 MUX, Half Adder, Full Adder, 2:4 Decoder, 4:1 MUX, 4-bit Comparator | [assignment-2](assignment-2/README.md) |
 | Assignment 3 | Gate-Level & Dataflow Modeling | Gate-Level Logic Gates & 2:1 MUX; Dataflow Half Adder, 2:1 MUX, 2:4 Decoder, 1-bit Comparator, 4:1 MUX | [assignment-3](assignment-3/README.md) |
 | Assignment 4 | Behavioural Combinational Arithmetic & Converters | 4-bit Adder/Subtractor, BCD-to-7-Segment, 4-bit ALU, Inc/Dec, Ripple Carry Adder, Carry Look-Ahead Adder, Binary-to-Gray | [assignment-4](assignment-4/README.md) |
+| Assignment 5 | Switch-Level MOS & Behavioural Flip-Flops | MOS NOT, NAND, OR, XOR, NOR; Positive-Edge SR, JK, D, T Flip-Flops | [assignment-5](assignment-5/README.md) |
 
 ## Tools Used
 - **Language:** Verilog HDL

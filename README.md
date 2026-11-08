@@ -11,7 +11,8 @@ verilog-systemverilog-portfolio/
 ├── assignment-3/
 ├── assignment-4/
 ├── assignment-5/
-└── assignment-6/
+├── assignment-6/
+└── assignment-7/
 ```
 
 ## Assignments
@@ -23,6 +24,7 @@ verilog-systemverilog-portfolio/
 | Assignment 4 | Behavioural Combinational Arithmetic & Converters | 4-bit Adder/Subtractor, BCD-to-7-Segment, 4-bit ALU, Inc/Dec, Ripple Carry Adder, Carry Look-Ahead Adder, Binary-to-Gray | [assignment-4](assignment-4/README.md) |
 | Assignment 5 | Switch-Level MOS & Behavioural Flip-Flops | MOS NOT, NAND, OR, XOR, NOR; Positive-Edge SR, JK, D, T Flip-Flops | [assignment-5](assignment-5/README.md) |
 | Assignment 6 | Flip-Flops with Reset & Latches | D-FF (Async/Sync Reset), JK-FF (Async Reset), SR Latch, Gated SR Latch, D Latch, JK Latch | [assignment-6](assignment-6/README.md) |
+| Assignment 7 | Counters & Shift Registers | 4-bit Up, Down, Up/Down Counters; SISO, SIPO, PISO, PIPO Shift Registers, Ring Counter | [assignment-7](assignment-7/README.md) |
 
 ## Tools Used
 - **Language:** Verilog HDL

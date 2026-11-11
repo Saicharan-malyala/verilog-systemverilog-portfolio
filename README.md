@@ -12,7 +12,8 @@ verilog-systemverilog-portfolio/
 ├── assignment-4/
 ├── assignment-5/
 ├── assignment-6/
-└── assignment-7/
+├── assignment-7/
+└── assignment-8/
 ```
 
 ## Assignments
@@ -25,6 +26,7 @@ verilog-systemverilog-portfolio/
 | Assignment 5 | Switch-Level MOS & Behavioural Flip-Flops | MOS NOT, NAND, OR, XOR, NOR; Positive-Edge SR, JK, D, T Flip-Flops | [assignment-5](assignment-5/README.md) |
 | Assignment 6 | Flip-Flops with Reset & Latches | D-FF (Async/Sync Reset), JK-FF (Async Reset), SR Latch, Gated SR Latch, D Latch, JK Latch | [assignment-6](assignment-6/README.md) |
 | Assignment 7 | Counters & Shift Registers | 4-bit Up, Down, Up/Down Counters; SISO, SIPO, PISO, PIPO Shift Registers, Ring Counter | [assignment-7](assignment-7/README.md) |
+| Assignment 8 | MOD Counters & Sequence Detectors (FSMs) | MOD-10, MOD-6, MOD-12 Counters; 101 & 1101 Moore/Mealy Overlapping & Non-Overlapping FSMs | [assignment-8](assignment-8/README.md) |
 
 ## Tools Used
 - **Language:** Verilog HDL

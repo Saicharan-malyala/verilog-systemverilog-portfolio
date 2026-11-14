@@ -21,6 +21,3 @@ vvp sim.out
 
 ## Waveform
 ![Waveform](waveform.png)
-
-> [!NOTE]
-> The extracted screenshot from the submission (`p04_i03.png`) displays a JK flip-flop simulation (`clk`, `reset`, `j`, `k`, `q`) rather than the `srlatch` (`s`, `r`, `q`) waveform. Run the testbench locally to observe `s`, `r`, and `q` directly.

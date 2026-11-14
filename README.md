@@ -7,13 +7,22 @@ A structured collection of Verilog HDL lab assignments covering combinational, s
 verilog-systemverilog-portfolio/
 ├── README.md
 ├── assignment-1/
+│   ├── README.md
+│   ├── Question1a/
+│   │   ├── codes/
+│   │   │   ├── design.v
+│   │   │   └── testbench.v
+│   │   ├── waveform.png
+│   │   └── README.md
+│   ├── Question1b/ ... Question6/
 ├── assignment-2/
 ├── assignment-3/
 ├── assignment-4/
 ├── assignment-5/
 ├── assignment-6/
 ├── assignment-7/
-└── assignment-8/
+├── assignment-8/
+└── assignment-9/
 ```
 
 ## Assignments
@@ -27,6 +36,7 @@ verilog-systemverilog-portfolio/
 | Assignment 6 | Flip-Flops with Reset & Latches | D-FF (Async/Sync Reset), JK-FF (Async Reset), SR Latch, Gated SR Latch, D Latch, JK Latch | [assignment-6](assignment-6/README.md) |
 | Assignment 7 | Counters & Shift Registers | 4-bit Up, Down, Up/Down Counters; SISO, SIPO, PISO, PIPO Shift Registers, Ring Counter | [assignment-7](assignment-7/README.md) |
 | Assignment 8 | MOD Counters & Sequence Detectors (FSMs) | MOD-10, MOD-6, MOD-12 Counters; 101 & 1101 Moore/Mealy Overlapping & Non-Overlapping FSMs | [assignment-8](assignment-8/README.md) |
+| Assignment 9 | Advanced Sequential, Memory & FSMs | Full Adder (VCD), Blocking vs Non-Blocking, /2 Clock Divider, 16-bit & 8-bit Shift Regs, 512B Sync RAM, 1331 Mealy (Gray), CDAC Moore (One-Hot) | [assignment-9](assignment-9/README.md) |
 
 ## Tools Used
 - **Language:** Verilog HDL

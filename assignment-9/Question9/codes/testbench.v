@@ -1,0 +1,50 @@
+`timescale 1ns/1ps
+module seq_cdac_moore_tb;
+reg clk, rst;
+reg [7:0] din;
+wire detect;
+seq_cdac_moore uut (.clk(clk), .rst(rst), .din(din), .detect(detect));
+initial clk = 0;
+always #5 clk = ~clk;
+initial begin
+    rst = 1; din = 8'h00; #12;
+    rst = 0;
+    din = 8'h58; #10;
+    din = 8'h43; #10;
+    din = 8'h44; #10;
+    din = 8'h41; #10;
+    din = 8'h43; #10;
+    din = 8'h44; #10;
+    din = 8'h41; #10;
+    din = 8'h43; #10;
+    din = 8'h43; #10;
+    din = 8'h44; #10;
+    din = 8'h41; #10;
+    din = 8'h43; #10;
+    din = 8'h44; #10;
+    din = 8'h43; #10;
+    din = 8'h44; #10;
+    din = 8'h41; #10;
+    din = 8'h43; #10;
+    din = 8'h41; #10;
+    din = 8'h41; #10;
+    din = 8'h43; #10;
+    din = 8'h44; #10;
+    din = 8'h41; #10;
+    din = 8'h43; #10;
+    din = 8'h43; #10;
+    din = 8'h44; #10;
+    din = 8'h41; #10;
+    din = 8'h43; #10;
+    din = 8'h43; #10;
+    din = 8'h44; #10;
+    din = 8'h41; #10;
+    din = 8'h43; #10;
+    din = 8'h51; #10;
+    din = 8'h43; #10;
+    din = 8'h44; #10;
+    din = 8'h41; #10;
+    din = 8'h00; #20;
+    $finish;
+end
+endmodule

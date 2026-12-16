@@ -1,0 +1,16 @@
+# Simulation & Build Artifacts
+work/
+xsim.dir/
+obj_dir/
+*.vcd
+*.fst
+*.wlf
+*.ucdb
+*.jou
+*.pb
+*.str
+*.out
+transcript
+modelsim.ini
+.DS_Store
+Thumbs.db

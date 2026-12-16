@@ -1,0 +1,86 @@
+# vsim -c -l ../phases/phase1_basic/transcript.log sync_fifo_basic_tb -do "run -all; quit -f" 
+# Start time: 00:17:34 on Dec 30,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# //  Questa Sim-64
+# //  Version 2024.1 win64 Feb  1 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.sync_fifo_basic_tb(fast)
+# run -all
+# T=0 | wr=0 rd=0 in=0 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# 
+# CASE 1: NO OPERATION
+# 
+# CASE 2: WRITE ONLY (3 entries: 10, 20, 30)
+# T=50000 | wr=1 rd=0 in=10 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=55000 | wr=1 rd=0 in=10 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=60000 | wr=1 rd=0 in=20 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=65000 | wr=1 rd=0 in=20 out=0 | cnt=2 wr_p=2 rd_p=0 full=0 empty=0
+# T=70000 | wr=1 rd=0 in=30 out=0 | cnt=2 wr_p=2 rd_p=0 full=0 empty=0
+# T=75000 | wr=1 rd=0 in=30 out=0 | cnt=3 wr_p=3 rd_p=0 full=0 empty=0
+# 
+# CASE 3: READ ONLY (2 entries: expect 10, 20)
+# T=80000 | wr=0 rd=1 in=0 out=0 | cnt=3 wr_p=3 rd_p=0 full=0 empty=0
+# T=85000 | wr=0 rd=1 in=0 out=10 | cnt=2 wr_p=3 rd_p=1 full=0 empty=0
+# T=95000 | wr=0 rd=1 in=0 out=20 | cnt=1 wr_p=3 rd_p=2 full=0 empty=0
+# 
+# CASE 4: SIMULTANEOUS READ & WRITE (count stays 1)
+# T=100000 | wr=1 rd=1 in=40 out=20 | cnt=1 wr_p=3 rd_p=2 full=0 empty=0
+# T=105000 | wr=1 rd=1 in=40 out=30 | cnt=1 wr_p=4 rd_p=3 full=0 empty=0
+# T=110000 | wr=1 rd=1 in=50 out=30 | cnt=1 wr_p=4 rd_p=3 full=0 empty=0
+# T=115000 | wr=1 rd=1 in=50 out=40 | cnt=1 wr_p=5 rd_p=4 full=0 empty=0
+# 
+# CASE 5: EMPTY CONDITION (drain remaining + extra reads)
+# T=120000 | wr=0 rd=1 in=0 out=40 | cnt=1 wr_p=5 rd_p=4 full=0 empty=0
+# T=125000 | wr=0 rd=1 in=0 out=50 | cnt=0 wr_p=5 rd_p=5 full=0 empty=1
+# 
+# CASE 6: FIFO FULL CONDITION (8 writes)
+# T=150000 | wr=1 rd=0 in=10 out=50 | cnt=0 wr_p=5 rd_p=5 full=0 empty=1
+# T=155000 | wr=1 rd=0 in=10 out=50 | cnt=1 wr_p=6 rd_p=5 full=0 empty=0
+# T=160000 | wr=1 rd=0 in=20 out=50 | cnt=1 wr_p=6 rd_p=5 full=0 empty=0
+# T=165000 | wr=1 rd=0 in=20 out=50 | cnt=2 wr_p=7 rd_p=5 full=0 empty=0
+# T=170000 | wr=1 rd=0 in=30 out=50 | cnt=2 wr_p=7 rd_p=5 full=0 empty=0
+# T=175000 | wr=1 rd=0 in=30 out=50 | cnt=3 wr_p=0 rd_p=5 full=0 empty=0
+# T=180000 | wr=1 rd=0 in=40 out=50 | cnt=3 wr_p=0 rd_p=5 full=0 empty=0
+# T=185000 | wr=1 rd=0 in=40 out=50 | cnt=4 wr_p=1 rd_p=5 full=0 empty=0
+# T=190000 | wr=1 rd=0 in=50 out=50 | cnt=4 wr_p=1 rd_p=5 full=0 empty=0
+# T=195000 | wr=1 rd=0 in=50 out=50 | cnt=5 wr_p=2 rd_p=5 full=0 empty=0
+# T=200000 | wr=1 rd=0 in=60 out=50 | cnt=5 wr_p=2 rd_p=5 full=0 empty=0
+# T=205000 | wr=1 rd=0 in=60 out=50 | cnt=6 wr_p=3 rd_p=5 full=0 empty=0
+# T=210000 | wr=1 rd=0 in=70 out=50 | cnt=6 wr_p=3 rd_p=5 full=0 empty=0
+# T=215000 | wr=1 rd=0 in=70 out=50 | cnt=7 wr_p=4 rd_p=5 full=0 empty=0
+# T=220000 | wr=1 rd=0 in=80 out=50 | cnt=7 wr_p=4 rd_p=5 full=0 empty=0
+# T=225000 | wr=1 rd=0 in=80 out=50 | cnt=8 wr_p=5 rd_p=5 full=1 empty=0
+# 
+# CASE 7: FIFO OVERFLOW PROTECTION (blocked write 200)
+# T=230000 | wr=1 rd=0 in=200 out=50 | cnt=8 wr_p=5 rd_p=5 full=1 empty=0
+# 
+# CASE 8: FIFO UNDERFLOW PROTECTION (9 reads on 8-deep FIFO)
+# T=240000 | wr=0 rd=1 in=0 out=50 | cnt=8 wr_p=5 rd_p=5 full=1 empty=0
+# T=245000 | wr=0 rd=1 in=0 out=10 | cnt=7 wr_p=5 rd_p=6 full=0 empty=0
+# T=255000 | wr=0 rd=1 in=0 out=20 | cnt=6 wr_p=5 rd_p=7 full=0 empty=0
+# T=265000 | wr=0 rd=1 in=0 out=30 | cnt=5 wr_p=5 rd_p=0 full=0 empty=0
+# T=275000 | wr=0 rd=1 in=0 out=40 | cnt=4 wr_p=5 rd_p=1 full=0 empty=0
+# T=285000 | wr=0 rd=1 in=0 out=50 | cnt=3 wr_p=5 rd_p=2 full=0 empty=0
+# T=295000 | wr=0 rd=1 in=0 out=60 | cnt=2 wr_p=5 rd_p=3 full=0 empty=0
+# T=305000 | wr=0 rd=1 in=0 out=70 | cnt=1 wr_p=5 rd_p=4 full=0 empty=0
+# T=315000 | wr=0 rd=1 in=0 out=80 | cnt=0 wr_p=5 rd_p=5 full=0 empty=1
+# 
+# Basic 8-case trace complete.
+# ** Note: $finish    : ../sync_fifo_basic_tb.sv(91)
+#    Time: 346 ns  Iteration: 0  Instance: /sync_fifo_basic_tb
+# End time: 00:17:36 on Dec 30,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0

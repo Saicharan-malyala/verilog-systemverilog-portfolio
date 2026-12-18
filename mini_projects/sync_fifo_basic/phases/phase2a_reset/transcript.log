@@ -1,0 +1,70 @@
+# vsim -l ../phases/phase2a_reset/transcript.log -voptargs="+acc" phase2a_reset_tb 
+# Start time: 23:40:47 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.phase2a_reset_tb(fast)
+# Loading work.counter_fifo(fast)
+# T=0 | wr=0 rd=0 in=0 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# 
+# CASE 9: Reset during active operation
+# T=30000 | wr=1 rd=0 in=11 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=35000 | wr=1 rd=0 in=11 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=40000 | wr=1 rd=0 in=22 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=45000 | wr=1 rd=0 in=22 out=0 | cnt=2 wr_p=2 rd_p=0 full=0 empty=0
+# T=50000 | wr=1 rd=0 in=33 out=0 | cnt=2 wr_p=2 rd_p=0 full=0 empty=0
+# T=55000 | wr=1 rd=0 in=33 out=0 | cnt=3 wr_p=3 rd_p=0 full=0 empty=0
+# T=60000 | wr=1 rd=1 in=44 out=0 | cnt=3 wr_p=3 rd_p=0 full=0 empty=0
+# T=65000 | wr=1 rd=1 in=44 out=11 | cnt=3 wr_p=4 rd_p=1 full=0 empty=0
+# T=70000 | wr=1 rd=1 in=99 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# [PASS] CASE 9 reset during active op: cnt=0 wr_p=0 rd_p=0 full=0 empty=1 out=0
+# [PASS] CASE 9 held across posedge: cnt=0 wr_p=0 rd_p=0 full=0 empty=1 out=0
+# T=80000 | wr=0 rd=0 in=99 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=90000 | wr=1 rd=0 in=55 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=95000 | wr=1 rd=0 in=55 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=100000 | wr=0 rd=1 in=0 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=105000 | wr=0 rd=1 in=0 out=55 | cnt=0 wr_p=1 rd_p=1 full=0 empty=1
+# [PASS] CASE 9 post-reset write/read recovered (55)
+# 
+# CASE 10: Reset while FIFO is FULL
+# T=110000 | wr=1 rd=0 in=10 out=55 | cnt=0 wr_p=1 rd_p=1 full=0 empty=1
+# T=115000 | wr=1 rd=0 in=10 out=55 | cnt=1 wr_p=2 rd_p=1 full=0 empty=0
+# T=120000 | wr=1 rd=0 in=20 out=55 | cnt=1 wr_p=2 rd_p=1 full=0 empty=0
+# T=125000 | wr=1 rd=0 in=20 out=55 | cnt=2 wr_p=3 rd_p=1 full=0 empty=0
+# T=130000 | wr=1 rd=0 in=30 out=55 | cnt=2 wr_p=3 rd_p=1 full=0 empty=0
+# T=135000 | wr=1 rd=0 in=30 out=55 | cnt=3 wr_p=4 rd_p=1 full=0 empty=0
+# T=140000 | wr=1 rd=0 in=40 out=55 | cnt=3 wr_p=4 rd_p=1 full=0 empty=0
+# T=145000 | wr=1 rd=0 in=40 out=55 | cnt=4 wr_p=5 rd_p=1 full=0 empty=0
+# T=150000 | wr=1 rd=0 in=50 out=55 | cnt=4 wr_p=5 rd_p=1 full=0 empty=0
+# T=155000 | wr=1 rd=0 in=50 out=55 | cnt=5 wr_p=6 rd_p=1 full=0 empty=0
+# T=160000 | wr=1 rd=0 in=60 out=55 | cnt=5 wr_p=6 rd_p=1 full=0 empty=0
+# T=165000 | wr=1 rd=0 in=60 out=55 | cnt=6 wr_p=7 rd_p=1 full=0 empty=0
+# T=170000 | wr=1 rd=0 in=70 out=55 | cnt=6 wr_p=7 rd_p=1 full=0 empty=0
+# T=175000 | wr=1 rd=0 in=70 out=55 | cnt=7 wr_p=0 rd_p=1 full=0 empty=0
+# T=180000 | wr=1 rd=0 in=80 out=55 | cnt=7 wr_p=0 rd_p=1 full=0 empty=0
+# T=185000 | wr=1 rd=0 in=80 out=55 | cnt=8 wr_p=1 rd_p=1 full=1 empty=0
+# T=190000 | wr=0 rd=0 in=80 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# [PASS] async assert check: cnt=0 wr_p=0 rd_p=0 full=0 empty=1 out=0
+# [PASS] CASE 10 reset from FULL: cnt=0 wr_p=0 rd_p=0 full=0 empty=1 out=0
+# 
+# CASE 11: Reset while FIFO holds partial data
+# T=220000 | wr=1 rd=0 in=101 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=225000 | wr=1 rd=0 in=101 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=230000 | wr=1 rd=0 in=102 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=235000 | wr=1 rd=0 in=102 out=0 | cnt=2 wr_p=2 rd_p=0 full=0 empty=0
+# T=240000 | wr=1 rd=0 in=103 out=0 | cnt=2 wr_p=2 rd_p=0 full=0 empty=0
+# T=245000 | wr=1 rd=0 in=103 out=0 | cnt=3 wr_p=3 rd_p=0 full=0 empty=0
+# T=250000 | wr=1 rd=0 in=104 out=0 | cnt=3 wr_p=3 rd_p=0 full=0 empty=0
+# T=255000 | wr=1 rd=0 in=104 out=0 | cnt=4 wr_p=4 rd_p=0 full=0 empty=0
+# T=260000 | wr=0 rd=0 in=104 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# [PASS] async assert check: cnt=0 wr_p=0 rd_p=0 full=0 empty=1 out=0
+# [PASS] CASE 11 reset from partial data: cnt=0 wr_p=0 rd_p=0 full=0 empty=1 out=0
+# 
+# PHASE 2A RESULT: PASS (0 errors) — Cases 9–11 verified.
+# ** Note: $finish    : ../phases/phase2a_reset/phase2a_reset_tb.sv(162)
+#    Time: 301 ns  Iteration: 0  Instance: /phase2a_reset_tb
+# 1
+# Break in Module phase2a_reset_tb at ../phases/phase2a_reset/phase2a_reset_tb.sv line 162

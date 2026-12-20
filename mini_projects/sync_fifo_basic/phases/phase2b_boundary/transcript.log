@@ -1,0 +1,154 @@
+# vsim -l ../phases/phase2b_boundary/transcript.log -voptargs="+acc" phase2b_boundary_tb 
+# Start time: 23:41:58 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.phase2b_boundary_tb(fast)
+# Loading work.counter_fifo(fast)
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: saich  Hostname: VICTUS-15  ProcessID: 21708
+#           Attempting to use alternate WLF file "./wlftdt9dbk".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftdt9dbk
+# T=0 | wr=0 rd=0 in=0 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# 
+# CASE 12: Write exactly DEPTH elements
+# T=30000 | wr=1 rd=0 in=1 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=35000 | wr=1 rd=0 in=1 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=40000 | wr=1 rd=0 in=2 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=45000 | wr=1 rd=0 in=2 out=0 | cnt=2 wr_p=2 rd_p=0 full=0 empty=0
+# T=50000 | wr=1 rd=0 in=3 out=0 | cnt=2 wr_p=2 rd_p=0 full=0 empty=0
+# T=55000 | wr=1 rd=0 in=3 out=0 | cnt=3 wr_p=3 rd_p=0 full=0 empty=0
+# T=60000 | wr=1 rd=0 in=4 out=0 | cnt=3 wr_p=3 rd_p=0 full=0 empty=0
+# T=65000 | wr=1 rd=0 in=4 out=0 | cnt=4 wr_p=4 rd_p=0 full=0 empty=0
+# T=70000 | wr=1 rd=0 in=5 out=0 | cnt=4 wr_p=4 rd_p=0 full=0 empty=0
+# T=75000 | wr=1 rd=0 in=5 out=0 | cnt=5 wr_p=5 rd_p=0 full=0 empty=0
+# T=80000 | wr=1 rd=0 in=6 out=0 | cnt=5 wr_p=5 rd_p=0 full=0 empty=0
+# T=85000 | wr=1 rd=0 in=6 out=0 | cnt=6 wr_p=6 rd_p=0 full=0 empty=0
+# T=90000 | wr=1 rd=0 in=7 out=0 | cnt=6 wr_p=6 rd_p=0 full=0 empty=0
+# T=95000 | wr=1 rd=0 in=7 out=0 | cnt=7 wr_p=7 rd_p=0 full=0 empty=0
+# T=100000 | wr=1 rd=0 in=8 out=0 | cnt=7 wr_p=7 rd_p=0 full=0 empty=0
+# T=105000 | wr=1 rd=0 in=8 out=0 | cnt=8 wr_p=0 rd_p=0 full=1 empty=0
+# [INFO] CASE 12 done: full=1 cnt=8
+# 
+# CASE 13: Read exactly DEPTH elements
+# T=110000 | wr=0 rd=1 in=0 out=0 | cnt=8 wr_p=0 rd_p=0 full=1 empty=0
+# T=115000 | wr=0 rd=1 in=0 out=1 | cnt=7 wr_p=0 rd_p=1 full=0 empty=0
+# T=125000 | wr=0 rd=1 in=0 out=2 | cnt=6 wr_p=0 rd_p=2 full=0 empty=0
+# T=135000 | wr=0 rd=1 in=0 out=3 | cnt=5 wr_p=0 rd_p=3 full=0 empty=0
+# T=145000 | wr=0 rd=1 in=0 out=4 | cnt=4 wr_p=0 rd_p=4 full=0 empty=0
+# T=155000 | wr=0 rd=1 in=0 out=5 | cnt=3 wr_p=0 rd_p=5 full=0 empty=0
+# T=165000 | wr=0 rd=1 in=0 out=6 | cnt=2 wr_p=0 rd_p=6 full=0 empty=0
+# T=175000 | wr=0 rd=1 in=0 out=7 | cnt=1 wr_p=0 rd_p=7 full=0 empty=0
+# T=185000 | wr=0 rd=1 in=0 out=8 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# [INFO] CASE 13 done: empty=1 cnt=0
+# 
+# CASE 14: Repeated single-element write/read
+# T=190000 | wr=1 rd=0 in=10 out=8 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=195000 | wr=1 rd=0 in=10 out=8 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=200000 | wr=0 rd=1 in=0 out=8 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=205000 | wr=0 rd=1 in=0 out=10 | cnt=0 wr_p=1 rd_p=1 full=0 empty=1
+# T=210000 | wr=1 rd=0 in=20 out=10 | cnt=0 wr_p=1 rd_p=1 full=0 empty=1
+# T=215000 | wr=1 rd=0 in=20 out=10 | cnt=1 wr_p=2 rd_p=1 full=0 empty=0
+# T=220000 | wr=0 rd=1 in=0 out=10 | cnt=1 wr_p=2 rd_p=1 full=0 empty=0
+# T=225000 | wr=0 rd=1 in=0 out=20 | cnt=0 wr_p=2 rd_p=2 full=0 empty=1
+# T=230000 | wr=1 rd=0 in=30 out=20 | cnt=0 wr_p=2 rd_p=2 full=0 empty=1
+# T=235000 | wr=1 rd=0 in=30 out=20 | cnt=1 wr_p=3 rd_p=2 full=0 empty=0
+# T=240000 | wr=0 rd=1 in=0 out=20 | cnt=1 wr_p=3 rd_p=2 full=0 empty=0
+# T=245000 | wr=0 rd=1 in=0 out=30 | cnt=0 wr_p=3 rd_p=3 full=0 empty=1
+# T=250000 | wr=1 rd=0 in=40 out=30 | cnt=0 wr_p=3 rd_p=3 full=0 empty=1
+# T=255000 | wr=1 rd=0 in=40 out=30 | cnt=1 wr_p=4 rd_p=3 full=0 empty=0
+# T=260000 | wr=0 rd=1 in=0 out=30 | cnt=1 wr_p=4 rd_p=3 full=0 empty=0
+# T=265000 | wr=0 rd=1 in=0 out=40 | cnt=0 wr_p=4 rd_p=4 full=0 empty=1
+# T=270000 | wr=1 rd=0 in=50 out=40 | cnt=0 wr_p=4 rd_p=4 full=0 empty=1
+# T=275000 | wr=1 rd=0 in=50 out=40 | cnt=1 wr_p=5 rd_p=4 full=0 empty=0
+# T=280000 | wr=0 rd=1 in=0 out=40 | cnt=1 wr_p=5 rd_p=4 full=0 empty=0
+# T=285000 | wr=0 rd=1 in=0 out=50 | cnt=0 wr_p=5 rd_p=5 full=0 empty=1
+# 
+# CASE 15: Alternating read and write
+# T=290000 | wr=1 rd=0 in=10 out=50 | cnt=0 wr_p=5 rd_p=5 full=0 empty=1
+# T=295000 | wr=1 rd=0 in=10 out=50 | cnt=1 wr_p=6 rd_p=5 full=0 empty=0
+# T=300000 | wr=1 rd=0 in=20 out=50 | cnt=1 wr_p=6 rd_p=5 full=0 empty=0
+# T=305000 | wr=1 rd=0 in=20 out=50 | cnt=2 wr_p=7 rd_p=5 full=0 empty=0
+# T=310000 | wr=0 rd=1 in=0 out=50 | cnt=2 wr_p=7 rd_p=5 full=0 empty=0
+# T=315000 | wr=0 rd=1 in=0 out=10 | cnt=1 wr_p=7 rd_p=6 full=0 empty=0
+# T=320000 | wr=1 rd=0 in=30 out=10 | cnt=1 wr_p=7 rd_p=6 full=0 empty=0
+# T=325000 | wr=1 rd=0 in=30 out=10 | cnt=2 wr_p=0 rd_p=6 full=0 empty=0
+# T=330000 | wr=0 rd=1 in=0 out=10 | cnt=2 wr_p=0 rd_p=6 full=0 empty=0
+# T=335000 | wr=0 rd=1 in=0 out=20 | cnt=1 wr_p=0 rd_p=7 full=0 empty=0
+# T=345000 | wr=0 rd=1 in=0 out=30 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# 
+# CASE 16: Simultaneous R/W when count = 1
+# T=346000 | wr=0 rd=0 in=0 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=380000 | wr=1 rd=0 in=10 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=385000 | wr=1 rd=0 in=10 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=390000 | wr=1 rd=1 in=20 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=395000 | wr=1 rd=1 in=20 out=10 | cnt=1 wr_p=2 rd_p=1 full=0 empty=0
+# T=400000 | wr=0 rd=1 in=0 out=10 | cnt=1 wr_p=2 rd_p=1 full=0 empty=0
+# T=405000 | wr=0 rd=1 in=0 out=20 | cnt=0 wr_p=2 rd_p=2 full=0 empty=1
+# 
+# CASE 17: Simultaneous R/W when count = DEPTH - 1
+# T=406000 | wr=0 rd=0 in=0 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=440000 | wr=1 rd=0 in=100 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=445000 | wr=1 rd=0 in=100 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=450000 | wr=1 rd=0 in=101 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=455000 | wr=1 rd=0 in=101 out=0 | cnt=2 wr_p=2 rd_p=0 full=0 empty=0
+# T=460000 | wr=1 rd=0 in=102 out=0 | cnt=2 wr_p=2 rd_p=0 full=0 empty=0
+# T=465000 | wr=1 rd=0 in=102 out=0 | cnt=3 wr_p=3 rd_p=0 full=0 empty=0
+# T=470000 | wr=1 rd=0 in=103 out=0 | cnt=3 wr_p=3 rd_p=0 full=0 empty=0
+# T=475000 | wr=1 rd=0 in=103 out=0 | cnt=4 wr_p=4 rd_p=0 full=0 empty=0
+# T=480000 | wr=1 rd=0 in=104 out=0 | cnt=4 wr_p=4 rd_p=0 full=0 empty=0
+# T=485000 | wr=1 rd=0 in=104 out=0 | cnt=5 wr_p=5 rd_p=0 full=0 empty=0
+# T=490000 | wr=1 rd=0 in=105 out=0 | cnt=5 wr_p=5 rd_p=0 full=0 empty=0
+# T=495000 | wr=1 rd=0 in=105 out=0 | cnt=6 wr_p=6 rd_p=0 full=0 empty=0
+# T=500000 | wr=1 rd=0 in=106 out=0 | cnt=6 wr_p=6 rd_p=0 full=0 empty=0
+# T=505000 | wr=1 rd=0 in=106 out=0 | cnt=7 wr_p=7 rd_p=0 full=0 empty=0
+# T=510000 | wr=1 rd=1 in=200 out=0 | cnt=7 wr_p=7 rd_p=0 full=0 empty=0
+# T=515000 | wr=1 rd=1 in=200 out=100 | cnt=7 wr_p=0 rd_p=1 full=0 empty=0
+# 
+# CASE 18: Simultaneous R/W when FULL
+# T=516000 | wr=0 rd=0 in=0 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=550000 | wr=1 rd=0 in=10 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=555000 | wr=1 rd=0 in=10 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=560000 | wr=1 rd=0 in=11 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=565000 | wr=1 rd=0 in=11 out=0 | cnt=2 wr_p=2 rd_p=0 full=0 empty=0
+# T=570000 | wr=1 rd=0 in=12 out=0 | cnt=2 wr_p=2 rd_p=0 full=0 empty=0
+# T=575000 | wr=1 rd=0 in=12 out=0 | cnt=3 wr_p=3 rd_p=0 full=0 empty=0
+# T=580000 | wr=1 rd=0 in=13 out=0 | cnt=3 wr_p=3 rd_p=0 full=0 empty=0
+# T=585000 | wr=1 rd=0 in=13 out=0 | cnt=4 wr_p=4 rd_p=0 full=0 empty=0
+# T=590000 | wr=1 rd=0 in=14 out=0 | cnt=4 wr_p=4 rd_p=0 full=0 empty=0
+# T=595000 | wr=1 rd=0 in=14 out=0 | cnt=5 wr_p=5 rd_p=0 full=0 empty=0
+# T=600000 | wr=1 rd=0 in=15 out=0 | cnt=5 wr_p=5 rd_p=0 full=0 empty=0
+# T=605000 | wr=1 rd=0 in=15 out=0 | cnt=6 wr_p=6 rd_p=0 full=0 empty=0
+# T=610000 | wr=1 rd=0 in=16 out=0 | cnt=6 wr_p=6 rd_p=0 full=0 empty=0
+# T=615000 | wr=1 rd=0 in=16 out=0 | cnt=7 wr_p=7 rd_p=0 full=0 empty=0
+# T=620000 | wr=1 rd=0 in=17 out=0 | cnt=7 wr_p=7 rd_p=0 full=0 empty=0
+# T=625000 | wr=1 rd=0 in=17 out=0 | cnt=8 wr_p=0 rd_p=0 full=1 empty=0
+# T=630000 | wr=1 rd=1 in=255 out=0 | cnt=8 wr_p=0 rd_p=0 full=1 empty=0
+# T=635000 | wr=1 rd=1 in=255 out=10 | cnt=7 wr_p=0 rd_p=1 full=0 empty=0
+# T=640000 | wr=0 rd=1 in=0 out=10 | cnt=7 wr_p=0 rd_p=1 full=0 empty=0
+# T=645000 | wr=0 rd=1 in=0 out=11 | cnt=6 wr_p=0 rd_p=2 full=0 empty=0
+# T=655000 | wr=0 rd=1 in=0 out=12 | cnt=5 wr_p=0 rd_p=3 full=0 empty=0
+# T=665000 | wr=0 rd=1 in=0 out=13 | cnt=4 wr_p=0 rd_p=4 full=0 empty=0
+# T=675000 | wr=0 rd=1 in=0 out=14 | cnt=3 wr_p=0 rd_p=5 full=0 empty=0
+# T=685000 | wr=0 rd=1 in=0 out=15 | cnt=2 wr_p=0 rd_p=6 full=0 empty=0
+# T=695000 | wr=0 rd=1 in=0 out=16 | cnt=1 wr_p=0 rd_p=7 full=0 empty=0
+# T=705000 | wr=0 rd=1 in=0 out=17 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# 
+# CASE 19: Simultaneous R/W when EMPTY
+# T=706000 | wr=0 rd=0 in=0 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=740000 | wr=1 rd=1 in=77 out=0 | cnt=0 wr_p=0 rd_p=0 full=0 empty=1
+# T=745000 | wr=1 rd=1 in=77 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=750000 | wr=0 rd=1 in=0 out=0 | cnt=1 wr_p=1 rd_p=0 full=0 empty=0
+# T=755000 | wr=0 rd=1 in=0 out=77 | cnt=0 wr_p=1 rd_p=1 full=0 empty=1
+# 
+# PHASE 2B RESULT: PASS (0 errors) — Cases 12–19 verified.
+# ** Note: $finish    : ../phases/phase2b_boundary/phase2b_boundary_tb.sv(216)
+#    Time: 776 ns  Iteration: 0  Instance: /phase2b_boundary_tb
+# 1
+# Break in Module phase2b_boundary_tb at ../phases/phase2b_boundary/phase2b_boundary_tb.sv line 216
+# End time: 23:43:04 on Dec 29,2026, Elapsed time: 0:01:06
+# Errors: 0, Warnings: 3

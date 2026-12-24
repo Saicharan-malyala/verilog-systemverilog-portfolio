@@ -1,0 +1,36 @@
+# vsim -l ../phases/phase4_data_burst/transcript.log -voptargs="+acc" phase4_data_burst_tb 
+# Start time: 23:44:56 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.phase4_data_burst_tb(fast)
+# Loading work.counter_fifo(fast)
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: saich  Hostname: VICTUS-15  ProcessID: 21708
+#           Attempting to use alternate WLF file "./wlfthargtx".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlfthargtx
+# 
+# CASE 24: Data patterns
+# [PASS] CASE 24 bit patterns
+# [PASS] CASE 24 ramp up
+# [PASS] CASE 24 ramp down
+# [PASS] CASE 24 random sample
+# 
+# CASE 25: Repeated identical data
+# [PASS] CASE 25 repeated values (10,10,10,20,20,30)
+# 
+# CASE 26: Min (0) and Max (255) data values
+# [PASS] CASE 26 min=0 and max=255 verified
+# 
+# CASE 27 & 28: Back-to-back writes and reads
+# [PASS] CASE 27/28 back-to-back burst
+# 
+# PHASE 4 RESULT: PASS (0 errors) — Cases 24–28 verified.
+# ** Note: $finish    : ../phases/phase4_data_burst/phase4_data_burst_tb.sv(150)
+#    Time: 1006 ns  Iteration: 0  Instance: /phase4_data_burst_tb
+# 1
+# Break in Module phase4_data_burst_tb at ../phases/phase4_data_burst/phase4_data_burst_tb.sv line 150

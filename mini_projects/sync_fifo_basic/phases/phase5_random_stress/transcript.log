@@ -1,0 +1,30 @@
+# vsim -l ../phases/phase5_random_stress/transcript.log -voptargs="+acc" phase5_random_stress_tb 
+# Start time: 23:46:52 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.phase5_random_stress_tb(fast)
+# Loading work.counter_fifo(fast)
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: saich  Hostname: VICTUS-15  ProcessID: 21708
+#           Attempting to use alternate WLF file "./wlft8j6qgj".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft8j6qgj
+# 
+# CASE 29: Random read/write operations (100 cycles)
+# 
+# CASE 30: Long-duration stress test (500 cycles)
+# 
+# CASE 31: Random reset during active operation (200 cycles)
+# 
+# Summary: wr_acc=351 rd_acc=326 ovf_blk=57 udf_blk=101 resets=14
+# PHASE 5 RESULT: PASS (0 errors) — Cases 29–31 verified.
+# ** Note: $finish    : ../phases/phase5_random_stress/phase5_random_stress_tb.sv(180)
+#    Time: 8296 ns  Iteration: 0  Instance: /phase5_random_stress_tb
+# 1
+# Break in Module phase5_random_stress_tb at ../phases/phase5_random_stress/phase5_random_stress_tb.sv line 180
+# End time: 23:50:26 on Dec 29,2026, Elapsed time: 0:03:34
+# Errors: 0, Warnings: 3

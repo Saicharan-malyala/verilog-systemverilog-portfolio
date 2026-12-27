@@ -7,13 +7,21 @@ A structured collection of Verilog HDL and SystemVerilog lab assignments coverin
 verilog-systemverilog-portfolio/
 ├── README.md
 ├── mini_projects/
-│   └── sync_fifo/
-│       ├── rtl/sync_fifo.sv
-│       ├── tb_class/ (modular SystemVerilog TB)
-│       ├── sim/run_questa.do
-│       ├── waveforms/ (Vivado timing diagrams)
-│       ├── logs/ (Tcl simulation logs)
-│       ├── tb_architecture.svg
+│   ├── sync_fifo/
+│   │   ├── rtl/sync_fifo.sv
+│   │   ├── tb_class/ (modular SystemVerilog TB)
+│   │   ├── sim/ (run_questa.do, coverage reports)
+│   │   ├── waveforms/ (Vivado timing diagrams)
+│   │   ├── logs/ (Tcl simulation logs)
+│   │   ├── tb_architecture.svg
+│   │   └── README.md
+│   └── sync_fifo_basic/
+│       ├── sync_fifo_basic.sv
+│       ├── sync_fifo_basic_tb.sv
+│       ├── phases/ (Phases 1–5: TBs, transcripts & waveforms)
+│       ├── docs/sync_fifo_basic_arch.svg
+│       ├── sim/ (run_phase.do, run_questa.do, README.md)
+│       ├── JOURNEY.md
 │       └── README.md
 ├── verilog/
 │   ├── assignment-1/
@@ -41,7 +49,8 @@ verilog-systemverilog-portfolio/
 ## Mini Projects
 | Project | Focus Area | Key Highlights | Link |
 | :--- | :--- | :--- | :--- |
-| Synchronous FIFO (8x8) | SystemVerilog Class-Based Verification & Timing-Diagram Debug | Custom SV TB (`tb_architecture.svg`), Queue Scoreboard, 1 Clean Pass + 3 Fault-Injection Case Studies (Vivado Waveforms & Tcl Logs) | [mini_projects/sync_fifo](mini_projects/sync_fifo/README.md) |
+| Synchronous FIFO (8x8) | SystemVerilog Class-Based Verification & Timing-Diagram Debug | Custom SV TB (`tb_architecture.svg`), Queue Scoreboard, 1 Clean Pass + 3 Fault-Injection Case Studies (Vivado Waveforms & Tcl Logs), QuestaSim Code Coverage | [mini_projects/sync_fifo](mini_projects/sync_fifo/README.md) |
+| Synchronous FIFO Basic (8x8) | Counter-Based RTL & Phased Verification (Cases 1–31) | Plain module SV RTL (`sync_fifo_basic.sv`), PCB-routed architecture SVG, 5 phased verification runs (`$monitor` traces → automated self-checking & random stress), Learning Journey | [mini_projects/sync_fifo_basic](mini_projects/sync_fifo_basic/README.md) |
 
 ## Verilog Assignments
 | Assignment | Focus Area | Key Topics | Link |

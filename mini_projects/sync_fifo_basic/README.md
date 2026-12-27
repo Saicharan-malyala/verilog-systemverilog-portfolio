@@ -1,6 +1,6 @@
 # Counter-Based Synchronous FIFO (8×8) — SystemVerilog
 
-**Overview**
+**Overview** | [Learning Journey](JOURNEY.md)
 
 A parameterized synchronous FIFO (`DATA_WIDTH = 8`, `DEPTH = 8`, `ADDR_WIDTH = $clog2(DEPTH)`) built with plain 3-bit pointers, an explicit `count` register, and active-low asynchronous reset (`rst_n`).
 
@@ -126,3 +126,5 @@ See [`sim/README.md`](sim/README.md) for QuestaSim batch, GUI, and zoom-window c
 
 ---
 
+## 5. Related Documentation
+- **[Learning Journey & Debug Notes](JOURNEY.md)** — real mistakes, timing insights, and Q&A breakthroughs

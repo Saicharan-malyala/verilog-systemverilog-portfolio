@@ -4,7 +4,10 @@
 // Uses an extra MSB on write_ptr and read_ptr (4 bits for depth 8) to
 // distinguish full from empty cleanly.
 //
-// Manual fault-injection lines (keep commented out for clean runs)
+// Optional compile-time fault injection (default build is clean):
+//   +define+FAULT1  -> missing !full guard
+//   +define+FAULT2  -> broken full MSB check
+//   +define+FAULT3  -> missing write_ptr wrap bit
 // -----------------------------------------------------------------------------
 `timescale 1ns/1ps
 
@@ -30,15 +33,21 @@ module sync_fifo (
     logic read_accepted;
 
     assign empty = (write_ptr == read_ptr);
-    // Full when wrap MSBs differ and lower 3 index bits match
-    assign full  = (write_ptr[3] != read_ptr[3]) && (write_ptr[2:0] == read_ptr[2:0]);
-    // [FAULT 2 - Broken full MSB check]:
-    //assign full = (write_ptr[2:0] == read_ptr[2:0]);
 
+    // Full when wrap MSBs differ and lower 3 index bits match
+`ifdef FAULT2
+    assign full = (write_ptr[2:0] == read_ptr[2:0]);
+`else
+    assign full = (write_ptr[3] != read_ptr[3]) && (write_ptr[2:0] == read_ptr[2:0]);
+`endif
+
+`ifdef FAULT1
+    assign write_accepted = write_en;
+`else
     assign write_accepted = write_en && !full;
-    // [FAULT 1 - Missing !full guard]:
-    //assign write_accepted = write_en;
-    assign read_accepted  = read_en && !empty;
+`endif
+
+    assign read_accepted = read_en && !empty;
 
     always_ff @(posedge clk) begin
         if (reset) begin
@@ -48,9 +57,11 @@ module sync_fifo (
         end else begin
             if (write_accepted) begin
                 memory[write_ptr[2:0]] <= write_data;
-                write_ptr              <= write_ptr + 4'd1;
-                // [FAULT 3 - Missing pointer wrap bit]:
-                 //write_ptr <= {1'b0, write_ptr[2:0] + 3'd1};
+`ifdef FAULT3
+                write_ptr <= {1'b0, write_ptr[2:0] + 3'd1};
+`else
+                write_ptr <= write_ptr + 4'd1;
+`endif
             end
 
             if (read_accepted) begin

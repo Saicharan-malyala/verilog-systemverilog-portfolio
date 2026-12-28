@@ -32,19 +32,6 @@ module tb_top;
         .read_ptr   (fifo_bus.read_ptr)
     );
 
-`ifdef ENABLE_SVA_COV
-    fifo_sva_cov u_sva_cov (
-        .clk       (clk),
-        .reset     (fifo_bus.reset),
-        .write_en  (fifo_bus.write_en),
-        .read_en   (fifo_bus.read_en),
-        .full      (fifo_bus.full),
-        .empty     (fifo_bus.empty),
-        .write_ptr (fifo_bus.write_ptr),
-        .read_ptr  (fifo_bus.read_ptr)
-    );
-`endif
-
     fifo_test test;
 
     initial begin

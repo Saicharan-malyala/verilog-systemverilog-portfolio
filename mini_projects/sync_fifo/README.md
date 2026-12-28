@@ -1,6 +1,6 @@
 # Synchronous FIFO (8 x 8) — SystemVerilog Verification Project
 
->  Verified an 8×8 synchronous FIFO (`rtl/sync_fifo.sv`) using a modular class-based SystemVerilog testbench (`tb_class/`) with a queue-based scoreboard. **Results:** Clean RTL passes (`errors=0`), while compile-time fault injection (`+define+FAULT1/2/3`) catches all 3 injected bugs (`errors=9`, `65`, `35`). Verified in **Xilinx Vivado XSim** (waveforms) and **QuestaSim 2024.1** (batch runs).
+> Verified an 8×8 synchronous FIFO (`rtl/sync_fifo.sv`) using a modular class-based SystemVerilog testbench (`tb_class/`) with a queue-based scoreboard. **Results:** Clean RTL passes (`errors=0`), while compile-time fault injection (`+define+FAULT1/2/3`) catches all 3 injected bugs (`errors=9`, `65`, `35`). Clean, F1, and F2 logs and waveforms: **Vivado XSim**. F3 log: **QuestaSim 2024.1**.
 
 ## 1. What the Circuit Was Meant to Do
 An 8-entry deep, 8-bit wide synchronous FIFO (`rtl/sync_fifo.sv`) operating on a single rising clock edge (`clk`) with active-high synchronous reset (`reset`). It uses 4-bit write and read pointers (`[3]` wrap bit + `[2:0]` memory index) to distinguish `full` from `empty` without wasting a storage slot:
@@ -87,7 +87,7 @@ To prove the testbench catches real RTL bugs—not just passing on a clean desig
 
 ### Fault 2: Broken `full` MSB Check (`+define+FAULT2`: `assign full = (write_ptr[2:0] == read_ptr[2:0]);`)
 - **Tcl Log:** [`logs/fault2_broken_full_msb.log`](logs/fault2_broken_full_msb.log) (`errors=65 | RESULT: FAIL`)
-- **Hypothesis → Test that would disprove it:** If the broken MSB check is the cause, `full` would only falsely assert when `write_ptr[2:0] == read_ptr[2:0]`, so `full` would deassert if `write_ptr` could advance past `0`.
+- **Hypothesis → Test that would disprove it:** If the broken MSB check is the cause, `full` will be `1` immediately after reset, when both pointers are `0` and nothing is stored. If `full=0` right after reset but writes still fail, the bug is elsewhere, such as write gating.
 
 1. **Segment 1 (`0 ns – 300 ns`) — Simultaneous `full=1` and `empty=1` After Reset:**
    - Immediately after reset (`0–27 ns`), `write_ptr=0` and `read_ptr=0` cause `full=1` and `empty=1` to assert simultaneously.
@@ -110,7 +110,7 @@ To prove the testbench catches real RTL bugs—not just passing on a clean desig
 ---
 
 ### Fault 3: Missing Pointer Wrap Bit (`+define+FAULT3`: `write_ptr <= {1'b0, write_ptr[2:0] + 3'd1};`)
-- **Log:** [`logs/fault3_missing_wrap_bit.log`](logs/fault3_missing_wrap_bit.log) (`errors=35 | RESULT: FAIL`)
+- **QuestaSim Log:** [`logs/fault3_missing_wrap_bit.log`](logs/fault3_missing_wrap_bit.log) (`errors=35 | RESULT: FAIL`)
 - **Hypothesis → Test that would disprove it:** If the missing wrap bit is the cause, a test that never writes more than 7 entries (no `7 -> 0` wrap) should pass with `errors=0`.
 
 - **What the Log Shows:** Without the MSB wrap bit `[3]`, `write_ptr` wraps `7 -> 0` instead of `7 -> 8` at Cycle 12 (`wr_ptr did not increment (7 -> 0)`). Because `write_ptr[3]` never flips, `full` never asserts (`full=0` at `q_size=8`), and when `read_ptr` catches up to `write_ptr`, `empty=1` falsely asserts while 8 entries are still queued—causing 35 scoreboard mismatches (`rdata`, `empty`, and `full`).

@@ -23,4 +23,4 @@ vlog -sv +define+FAULT3 rtl/sync_fifo.sv tb_class/fifo_if.sv tb_class/fifo_pkg.s
 vsim -c tb_top -do "run -all; quit -f"
 ```
 
-> **Note:** Also compatible with Xilinx Vivado XSim (`tb_top.sv` + `rtl/sync_fifo.sv`). Standard SystemVerilog constructs are used throughout, so any IEEE 1800-2017 compliant simulator (QuestaSim, Vivado XSim, VCS, Xcelium) can compile and run the testbench.
+> **Note:** Tested on QuestaSim 2024.1 and Vivado XSim; other simulators not tried.

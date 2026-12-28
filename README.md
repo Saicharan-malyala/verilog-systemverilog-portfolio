@@ -6,6 +6,15 @@ A structured collection of Verilog HDL and SystemVerilog lab assignments coverin
 ```text
 verilog-systemverilog-portfolio/
 ├── README.md
+├── mini_projects/
+│   └── sync_fifo/
+│       ├── rtl/sync_fifo.sv
+│       ├── tb_class/ (modular SystemVerilog TB)
+│       ├── sim/run_questa.do
+│       ├── waveforms/ (Vivado timing diagrams)
+│       ├── logs/ (Tcl simulation logs)
+│       ├── tb_architecture.svg
+│       └── README.md
 ├── verilog/
 │   ├── assignment-1/
 │   │   ├── README.md
@@ -28,6 +37,11 @@ verilog-systemverilog-portfolio/
     │   └── Question2/ ... Question7/
     └── assignment-2/ ... assignment-5/
 ```
+
+## Mini Projects
+| Project | Focus Area | Key Highlights | Link |
+| :--- | :--- | :--- | :--- |
+| Synchronous FIFO (8x8) | SystemVerilog Class-Based Verification & Timing-Diagram Debug | Custom SV TB (`tb_architecture.svg`), Queue Scoreboard, 1 Clean Pass + 3 Fault-Injection Case Studies (Vivado Waveforms & Tcl Logs) | [mini_projects/sync_fifo](mini_projects/sync_fifo/README.md) |
 
 ## Verilog Assignments
 | Assignment | Focus Area | Key Topics | Link |

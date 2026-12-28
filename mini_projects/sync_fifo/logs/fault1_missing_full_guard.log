@@ -1,0 +1,22 @@
+# [FAULT 1 - Missing !full guard]: assign write_accepted = write_en;
+# run all
+[TEST] Starting Sync FIFO active core scenarios (T1-T9)...
+[SCB FAIL] Cycle 16: wr_ptr changed unexpectedly (10 -> 11, wr=1 full_before=1)
+[SCB FAIL] Cycle 16: full mismatch (got=0, q_size=8)
+[SCB FAIL] Cycle 18: rdata mismatch exp=0xa0 got=0xee
+[SCB FAIL] Cycle 18: full mismatch (got=0, q_size=8)
+[SCB FAIL] Cycle 19: rdata mismatch exp=0xa1 got=0xff
+[SCB FAIL] Cycle 19: full mismatch (got=1, q_size=7)
+[SCB FAIL] Cycle 26: rdata mismatch exp=0xff got=0xee
+[SCB FAIL] Cycle 26: empty mismatch (got=0, q_size=0)
+[SCB FAIL] Cycle 27: rdata mismatch exp=0x00 got=0xff
+[INFO] Cycle 62: mid-op reset cleared 1 queued byte(s)
+[INFO] Cycle 65: underflow read blocked at EMPTY (rd_ptr frozen at 1)
+------------------------------------------------------------
+SYNC FIFO CLASS TB DONE | driven=63 | checked=65 | errors=9
+------------------------------------------------------------
+RESULT: FAIL
+$finish called at time : 647 ns : tb_top.sv Line 58
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:13 . Memory (MB): peak = 2361.449 ; gain = 0.000

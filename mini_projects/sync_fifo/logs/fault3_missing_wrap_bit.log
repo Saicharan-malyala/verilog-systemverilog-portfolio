@@ -1,0 +1,23 @@
+# [FAULT 3 - Missing pointer wrap bit]: write_ptr <= {1'b0, write_ptr[2:0] + 3'd1};
+# run all
+[TEST] Starting Sync FIFO active core scenarios (T1-T9)...
+[SCB FAIL] Cycle 4: wr_ptr did not increment (0 -> 0)
+[SCB FAIL] Cycle 4: empty mismatch (got=1, q_size=1)
+[INFO] Cycle 5: underflow read blocked at EMPTY (rd_ptr frozen at 0)
+[SCB FAIL] Cycle 5: empty mismatch (got=1, q_size=1)
+... (cycles 6-61: wr_ptr fails to advance/wrap properly, empty=1 stuck)
+[INFO] Cycle 62: mid-op reset cleared 31 queued byte(s)
+[SCB FAIL] Cycle 63: wr_ptr did not increment (0 -> 0)
+[SCB FAIL] Cycle 63: empty mismatch (got=1, q_size=1)
+[INFO] Cycle 64: underflow read blocked at EMPTY (rd_ptr frozen at 0)
+[SCB FAIL] Cycle 64: empty mismatch (got=1, q_size=1)
+[INFO] Cycle 65: underflow read blocked at EMPTY (rd_ptr frozen at 0)
+[SCB FAIL] Cycle 65: empty mismatch (got=1, q_size=1)
+------------------------------------------------------------
+SYNC FIFO CLASS TB DONE | driven=63 | checked=65 | errors=94
+------------------------------------------------------------
+RESULT: FAIL
+$finish called at time : 647 ns : tb_top.sv Line 58
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:10 . Memory (MB): peak = 2361.449 ; gain = 0.000

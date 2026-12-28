@@ -1,0 +1,25 @@
+# [FAULT 2 - Broken full MSB check]: assign full = (write_ptr[2:0] == read_ptr[2:0]);
+# run all
+[TEST] Starting Sync FIFO active core scenarios (T1-T9)...
+[SCB FAIL] Cycle 1: reset mismatch wr_ptr=0 rd_ptr=0 full=1 empty=1 rdata=0x00
+[SCB FAIL] Cycle 2: reset mismatch wr_ptr=0 rd_ptr=0 full=1 empty=1 rdata=0x00
+[SCB FAIL] Cycle 3: reset mismatch wr_ptr=0 rd_ptr=0 full=1 empty=1 rdata=0x00
+[INFO] Cycle 4: overflow write blocked at FULL (wr_ptr frozen at 0)
+[SCB FAIL] Cycle 4: full mismatch (got=1, q_size=0)
+... (cycles 5-60: full=1 asserted when FIFO is empty, blocking all writes)
+[SCB FAIL] Cycle 61: full mismatch (got=1, q_size=0)
+[SCB FAIL] Cycle 62: reset mismatch wr_ptr=0 rd_ptr=0 full=1 empty=1 rdata=0x00
+[INFO] Cycle 63: overflow write blocked at FULL (wr_ptr frozen at 0)
+[SCB FAIL] Cycle 63: full mismatch (got=1, q_size=0)
+[INFO] Cycle 64: underflow read blocked at EMPTY (rd_ptr frozen at 0)
+[SCB FAIL] Cycle 64: full mismatch (got=1, q_size=0)
+[INFO] Cycle 65: underflow read blocked at EMPTY (rd_ptr frozen at 0)
+[SCB FAIL] Cycle 65: full mismatch (got=1, q_size=0)
+------------------------------------------------------------
+SYNC FIFO CLASS TB DONE | driven=63 | checked=65 | errors=65
+------------------------------------------------------------
+RESULT: FAIL
+$finish called at time : 647 ns : tb_top.sv Line 58
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:09 . Memory (MB): peak = 2361.449 ; gain = 0.000

@@ -1,0 +1,17 @@
+# Vivado XSim Clean Run (errors=0)
+# run all
+[TEST] Starting Sync FIFO active core scenarios (T1-T9)...
+[INFO] Cycle 16: overflow write blocked at FULL (wr_ptr frozen at 10)
+[INFO] Cycle 17: overflow write blocked at FULL (wr_ptr frozen at 10)
+[INFO] Cycle 26: underflow read blocked at EMPTY (rd_ptr frozen at 10)
+[INFO] Cycle 27: underflow read blocked at EMPTY (rd_ptr frozen at 10)
+[INFO] Cycle 62: mid-op reset cleared 1 queued byte(s)
+[INFO] Cycle 65: underflow read blocked at EMPTY (rd_ptr frozen at 1)
+------------------------------------------------------------
+SYNC FIFO CLASS TB DONE | driven=63 | checked=65 | errors=0
+------------------------------------------------------------
+RESULT: PASS
+$finish called at time : 647 ns : tb_top.sv Line 58
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:09 . Memory (MB): peak = 2361.449 ; gain = 0.000

@@ -1,23 +1,28 @@
 # [FAULT 3 - Missing pointer wrap bit]: write_ptr <= {1'b0, write_ptr[2:0] + 3'd1};
-# run all
+# QuestaSim run -all
 [TEST] Starting Sync FIFO active core scenarios (T1-T9)...
-[SCB FAIL] Cycle 4: wr_ptr did not increment (0 -> 0)
-[SCB FAIL] Cycle 4: empty mismatch (got=1, q_size=1)
-[INFO] Cycle 5: underflow read blocked at EMPTY (rd_ptr frozen at 0)
-[SCB FAIL] Cycle 5: empty mismatch (got=1, q_size=1)
-... (cycles 6-61: wr_ptr fails to advance/wrap properly, empty=1 stuck)
-[INFO] Cycle 62: mid-op reset cleared 31 queued byte(s)
-[SCB FAIL] Cycle 63: wr_ptr did not increment (0 -> 0)
-[SCB FAIL] Cycle 63: empty mismatch (got=1, q_size=1)
-[INFO] Cycle 64: underflow read blocked at EMPTY (rd_ptr frozen at 0)
-[SCB FAIL] Cycle 64: empty mismatch (got=1, q_size=1)
-[INFO] Cycle 65: underflow read blocked at EMPTY (rd_ptr frozen at 0)
-[SCB FAIL] Cycle 65: empty mismatch (got=1, q_size=1)
+[SCB FAIL] Cycle 12: wr_ptr did not increment (7 -> 0)
+[SCB FAIL] Cycle 14: empty mismatch (got=1, q_size=8)
+[SCB FAIL] Cycle 14: full mismatch (got=0, q_size=8)
+[SCB FAIL] Cycle 17: rdata mismatch exp=0xa0 got=0xee
+[SCB FAIL] Cycle 18: rdata mismatch exp=0xa1 got=0xff
+[SCB FAIL] Cycle 18: empty mismatch (got=1, q_size=8)
+[SCB FAIL] Cycle 18: full mismatch (got=0, q_size=8)
+[INFO] Cycle 19: underflow read blocked at EMPTY (rd_ptr frozen at 4)
+... (cycles 19-32: false empty=1 & full=0 mismatches, rdata corruption)
+[SCB FAIL] Cycle 33: wr_ptr did not increment (7 -> 0)
+[SCB FAIL] Cycle 34: rdata mismatch exp=0xa5 got=0x33
+[INFO] Cycle 35: overflow write blocked at FULL (wr_ptr frozen at 0)
+[INFO] Cycle 48: overflow write blocked at FULL (wr_ptr frozen at 6)
+[INFO] Cycle 49: overflow write blocked at FULL (wr_ptr frozen at 6)
+[INFO] Cycle 50: overflow write blocked at FULL (wr_ptr frozen at 6)
+[INFO] Cycle 51: overflow write blocked at FULL (wr_ptr frozen at 6)
+[SCB FAIL] Cycle 53: wr_ptr did not increment (7 -> 0)
+[INFO] Cycle 61: mid-op reset cleared 4 queued byte(s)
+[INFO] Cycle 64: underflow read blocked at EMPTY (rd_ptr frozen at 1)
 ------------------------------------------------------------
-SYNC FIFO CLASS TB DONE | driven=63 | checked=65 | errors=94
+SYNC FIFO CLASS TB DONE | driven=63 | checked=64 | errors=35
 ------------------------------------------------------------
 RESULT: FAIL
-$finish called at time : 647 ns : tb_top.sv Line 58
-INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_behav' loaded.
-INFO: [USF-XSim-97] XSim simulation ran for all
-launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:10 . Memory (MB): peak = 2361.449 ; gain = 0.000
+$finish : tb_class/tb_top.sv(55)
+Errors: 0, Warnings: 0

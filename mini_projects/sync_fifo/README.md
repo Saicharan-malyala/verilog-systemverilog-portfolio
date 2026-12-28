@@ -82,19 +82,9 @@ To prove the testbench catches real RTL bugs—not just passing on a clean desig
 ---
 
 ### Fault 3: Missing Pointer Wrap Bit (`write_ptr <= {1'b0, write_ptr[2:0] + 3'd1};`)
-- **Tcl Log:** [`logs/fault3_missing_wrap_bit.log`](logs/fault3_missing_wrap_bit.log) (`errors=94 | RESULT: FAIL`)
+- **Log:** [`logs/fault3_missing_wrap_bit.log`](logs/fault3_missing_wrap_bit.log) (`errors=35 | RESULT: FAIL`)
 
-1. **Segment 1 (`0 ns – 300 ns`) — Pointers Stuck at `0`, `empty=1`:**
-   - `write_ptr[3:0]` and `read_ptr[3:0]` fail to advance (`wr_ptr did not increment (0 -> 0)`), leaving `empty=1` and `read_data=0x00` throughout all writes and reads.
-   ![Fault 3 0-300ns](waveforms/image6.png)
-
-2. **Segment 2 (`295 ns – 600 ns`) — Continuous Empty Mismatch:**
-   - `write_ptr` and `read_ptr` remain frozen at `0` while the scoreboard queue grows, causing continuous `empty mismatch` failures.
-   ![Fault 3 295-600ns](waveforms/image7.png)
-
-3. **Segment 3 (`390 ns – 647 ns`) — End of Simulation:**
-   - Remains stuck at `0` through mid-op reset and `$finish` at `647 ns` (`errors=94`).
-   ![Fault 3 390-647ns](waveforms/image8.png)
+- **What the Log Shows:** Without the MSB wrap bit `[3]`, `write_ptr` wraps `7 -> 0` instead of `7 -> 8` at Cycle 12 (`wr_ptr did not increment (7 -> 0)`). Because `write_ptr[3]` never flips, `full` never asserts (`full=0` at `q_size=8`), and when `read_ptr` catches up to `write_ptr`, `empty=1` falsely asserts while 8 entries are still queued—causing 35 scoreboard mismatches (`rdata`, `empty`, and `full`).
 
 ---
 

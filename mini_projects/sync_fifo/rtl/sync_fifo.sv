@@ -33,9 +33,9 @@ module sync_fifo (
     // Full when wrap MSBs differ and lower 3 index bits match
     assign full  = (write_ptr[3] != read_ptr[3]) && (write_ptr[2:0] == read_ptr[2:0]);
     // [FAULT 2 - Broken full MSB check]:
-    assign full = (write_ptr[2:0] == read_ptr[2:0]);
+    //assign full = (write_ptr[2:0] == read_ptr[2:0]);
 
-    //assign write_accepted = write_en && !full;
+    assign write_accepted = write_en && !full;
     // [FAULT 1 - Missing !full guard]:
     //assign write_accepted = write_en;
     assign read_accepted  = read_en && !empty;

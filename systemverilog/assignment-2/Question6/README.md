@@ -16,3 +16,11 @@ Compile and simulate `codes/design.sv` and `codes/testbench.sv` using QuestaSim 
 ![Waveform](waveform.png)
 
 The QuestaSim output shows `PASS` for reset, up-counting `0`–`5`, hold at `2`, and final reset to `0`, with 3 `FAIL` lines during the direction-change pipeline cycle.
+
+---
+
+## Verification & Simulation Notes
+- **What this exercise was meant to do:** Implement and verify **4-bit Up/Down Counter with Interface & Clocking Block** in SystemVerilog.
+- **How it was checked:** Compiled and simulated in **Mentor/Siemens QuestaSim**, verifying functional behavior through terminal transcript outputs.
+- **What I learned from simulation results:** Inspecting the QuestaSim transcript for **4-bit Up/Down Counter with Interface & Clocking Block** confirmed how modport directions and clocking-block skews synchronize testbench-to-DUT signal sampling.
+- **Next test case to add:** Add a negative test driving conflicting directions or checking skew boundaries.

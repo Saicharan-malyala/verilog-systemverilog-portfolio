@@ -23,3 +23,11 @@ vvp sim.out
 
 - `rst` is high for `0 ns`–`12 ns`, holding `count[3:0]` at `0`.
 - After `rst` drops to `0`, `count[3:0]` increments on each rising clock edge: `0, 1, 2, ..., 9, a, b, c, d, e, f, 0, 1`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 1: 4-bit Synchronous Up Counter** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Inspecting clock-edge transitions for **Question 1: 4-bit Synchronous Up Counter** on the Vivado waveform verifies synchronous count progression, modulus wrap-around, and reset behavior.
+- **Next test case to add:** Add a mid-count reset/enable-toggle test case to verify count hold and clean recovery.

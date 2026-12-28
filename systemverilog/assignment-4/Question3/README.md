@@ -16,3 +16,11 @@ Compile and simulate `codes/design.sv` using QuestaSim (`vlog codes/design.sv &&
 ![Waveform](waveform.png)
 
 The QuestaSim output confirms 0 errors across 100 base runs (`READ=55 WRITE=30 CTRL=15`), 100 inline `length==100` runs, and 100 derived `1..8` runs.
+
+---
+
+## Verification & Simulation Notes
+- **What this exercise was meant to do:** Implement and verify **Constrained Randomization, Soft Constraints & Inheritance** in SystemVerilog.
+- **How it was checked:** Compiled and simulated in **Mentor/Siemens QuestaSim**, verifying functional behavior through terminal transcript outputs.
+- **What I learned from simulation results:** Reviewing QuestaSim outputs for **Constrained Randomization, Soft Constraints & Inheritance** confirmed how encapsulation, virtual methods, and dynamic dispatch structure reusable verification components.
+- **Next test case to add:** Extend the class hierarchy with a constrained-random transaction test.

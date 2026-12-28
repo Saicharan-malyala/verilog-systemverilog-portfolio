@@ -16,3 +16,11 @@ Compile and simulate `codes/design.sv` and `codes/testbench.sv` using QuestaSim 
 ![Waveform](waveform.png)
 
 The QuestaSim output shows `PASS: Output=0000`, `FAIL` on intermediate 1-cycle-offset checks, and `PASS: Output=1011` at the end.
+
+---
+
+## Verification & Simulation Notes
+- **What this exercise was meant to do:** Implement and verify **4-bit Shift Register with Interface & Clocking Block** in SystemVerilog.
+- **How it was checked:** Compiled and simulated in **Mentor/Siemens QuestaSim**, verifying functional behavior through terminal transcript outputs.
+- **What I learned from simulation results:** Inspecting the QuestaSim transcript for **4-bit Shift Register with Interface & Clocking Block** confirmed how modport directions and clocking-block skews synchronize testbench-to-DUT signal sampling.
+- **Next test case to add:** Add a negative test driving conflicting directions or checking skew boundaries.

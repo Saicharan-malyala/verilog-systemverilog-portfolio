@@ -21,3 +21,11 @@ iverilog -o sim codes/design.v codes/testbench.v && vvp sim
 ![Waveform](waveform.png)
 
 - `detect` pulses high for one clock cycle whenever `din[1:0]` completes `1, 3, 3, 1` without overlap.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Sequence Detector – "1331" (Mealy FSM, Gray Code, Non-Overlapping)** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Tracing state transitions and output assertions for **Sequence Detector – "1331" (Mealy FSM, Gray Code, Non-Overlapping)** on the Vivado waveform confirms accurate state encoding, reset initialization, and overlapping/non-overlapping detection timing.
+- **Next test case to add:** Add a back-to-back overlapping bit-stream test case and an unexpected mid-sequence reset check.

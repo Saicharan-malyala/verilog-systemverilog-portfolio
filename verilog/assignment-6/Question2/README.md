@@ -24,3 +24,11 @@ vvp sim.out
 - `q` starts at `1` even though `reset` is `1` at `0 ns`, proving reset does not act asynchronously.
 - At `5 ns` (`posedge clk`), `reset` transitions to `0` and `d` is `1`, so `q` remains `1`.
 - At `10 ns`, `reset` is asserted (`1`) while `clk` is falling, so `q` stays `1` until the next `posedge clk` at `15 ns`, where `q` synchronously resets to `0`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 2: D Flip-Flop with Synchronous Reset** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **Question 2: D Flip-Flop with Synchronous Reset** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

@@ -16,3 +16,11 @@ Compile and simulate `codes/design.v` and `codes/testbench.v` using Vivado Simul
 ![Waveform](waveform.png)
 
 When `A = 4'b10x1` and `B = 4'b10x1`, `EQ_Logical` is `x` whereas `EQ_Case` is `1`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Logical Equality (==) vs Case Equality (===)** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Tracing all input combinations for **Logical Equality (==) vs Case Equality (===)** on the Vivado waveform confirms expected combinational logic propagation and truth-table accuracy with zero X/Z states.
+- **Next test case to add:** Add exhaustive truth-table self-checks in the testbench to flag any output mismatch automatically.

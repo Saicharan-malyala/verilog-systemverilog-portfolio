@@ -21,3 +21,11 @@ vvp sim
 ![Waveform](waveform.png)
 
 - `q` sets to `1` at `15 ns` (`j=1, k=0`), holds at `25 ns`, resets to `0` at `35 ns` (`j=0, k=1`), toggles `0 -> 1 -> 0 -> 1` on consecutive rising edges at `45, 55, 65 ns` (`j=1, k=1`), and resets to `0` at `75 ns` (`j=0, k=1`).
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 7: JK Flip-Flop** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **Question 7: JK Flip-Flop** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

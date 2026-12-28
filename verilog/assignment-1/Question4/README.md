@@ -16,3 +16,11 @@ Compile and simulate `codes/design.v` and `codes/testbench.v` using Vivado Simul
 ![Waveform](waveform.png)
 
 The waveform shows `A` taking values `0001, 0011, 1000, 1011, 1111` and the corresponding shifted outputs.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **4-Bit Left and Right Shift Operators** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **4-Bit Left and Right Shift Operators** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

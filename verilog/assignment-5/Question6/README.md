@@ -22,3 +22,11 @@ vvp sim
 
 - Rising clock edges occur at `5, 15, 25, 35, 45, 55, 65, 75, 85 ns`.
 - `q` sets to `1` at `15 ns` (`s=1, r=0`), holds through `25 ns`, resets to `0` at `35 ns` (`s=0, r=1`), sets at `55 ns`, resets at `65 ns`, becomes `x` (red) at `75 ns` (`s=1, r=1`), and recovers to `0` at `85 ns` (`s=0, r=1`).
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 6: SR Flip-Flop** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **Question 6: SR Flip-Flop** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

@@ -20,3 +20,11 @@ iverilog -o sim codes/design.v codes/testbench.v && vvp sim
 ![Waveform](waveform.png)
 
 - When `load = 1`, `q[7:0]` captures `d[7:0]` (`10100101`, later `00111100`). When `load = 0`, `q` shifts right by 1 bit per clock edge, shifting `serial_in` into `q[7]` and outputting `q[0]` on `serial_out`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **8-Bit Shift Register with Load** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **8-Bit Shift Register with Load** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

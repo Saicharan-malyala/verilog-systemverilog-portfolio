@@ -16,3 +16,11 @@ Compile and simulate `codes/design.sv` using QuestaSim (`vlog codes/design.sv &&
 ![Waveform](waveform.png)
 
 The QuestaSim output displays `62000` for Permanent (ID 101) and `35000` for Contract (ID 201).
+
+---
+
+## Verification & Simulation Notes
+- **What this exercise was meant to do:** Implement and verify **Employee Salary Polymorphism** in SystemVerilog.
+- **How it was checked:** Compiled and simulated in **Mentor/Siemens QuestaSim**, verifying functional behavior through terminal transcript outputs.
+- **What I learned from simulation results:** Reviewing QuestaSim outputs for **Employee Salary Polymorphism** confirmed how encapsulation, virtual methods, and dynamic dispatch structure reusable verification components.
+- **Next test case to add:** Extend the class hierarchy with a constrained-random transaction test.

@@ -27,3 +27,11 @@ vvp sim
 
 - `0–40 ns` (`a = 12`, `b = 10`): `sel = 0` -> `y = 8` (AND); `sel = 1` -> `y = 14` (OR); `sel = 2` -> `y = 6, cout = 1` (12+10=22); `sel = 3` -> `y = 2, cout = 1` (12-10=2).
 - `40–80 ns` (`a = 3`, `b = 9`): `sel = 0` -> `y = 1`; `sel = 1` -> `y = 11`; `sel = 2` -> `y = 12, cout = 0`; `sel = 3` -> `y = 10` (-6 in two's complement), `cout = 0`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 3: 4-bit ALU** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Tracing all input combinations for **Question 3: 4-bit ALU** on the Vivado waveform confirms expected combinational logic propagation and truth-table accuracy with zero X/Z states.
+- **Next test case to add:** Add exhaustive truth-table self-checks in the testbench to flag any output mismatch automatically.

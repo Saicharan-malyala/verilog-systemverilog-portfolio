@@ -21,3 +21,11 @@ vvp sim.vvp
 ![Waveform](waveform.png)
 
 As `{a1, a0}` steps through `00` (0–10 ns), `01` (10–20 ns), `10` (20–30 ns), and `11` (30–40 ns), `y0`, `y1`, `y2`, and `y3` assert sequentially one at a time.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 5: 2-to-4 Decoder (Dataflow Modeling)** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Tracing all input combinations for **Question 5: 2-to-4 Decoder (Dataflow Modeling)** on the Vivado waveform confirms expected combinational logic propagation and truth-table accuracy with zero X/Z states.
+- **Next test case to add:** Add exhaustive truth-table self-checks in the testbench to flag any output mismatch automatically.

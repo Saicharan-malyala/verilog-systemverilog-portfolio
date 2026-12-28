@@ -10,3 +10,11 @@
 | Question6 | Shared Resource Control using Semaphore | [Question6](Question6/README.md) |
 | Question7 | Vehicle Sensor & Controller using Mailbox | [Question7](Question7/README.md) |
 | Question8 | Complete Traffic Signal Controller | [Question8](Question8/README.md) |
+
+---
+
+## Verification & Simulation Notes
+- **What this exercise was meant to do:** Implement and verify **SystemVerilog Assignment 5 — Concurrency, Events, Semaphores & Mailboxes** in SystemVerilog.
+- **How it was checked:** Compiled and simulated in **Mentor/Siemens QuestaSim**, verifying functional behavior through terminal transcript outputs.
+- **What I learned from simulation results:** Tracing QuestaSim execution order for **SystemVerilog Assignment 5 — Concurrency, Events, Semaphores & Mailboxes** confirmed how parallel threads, mailboxes, and semaphores prevent race conditions and synchronize producer-consumer flows.
+- **Next test case to add:** Add a timeout watchdog check to detect deadlocks under contention.

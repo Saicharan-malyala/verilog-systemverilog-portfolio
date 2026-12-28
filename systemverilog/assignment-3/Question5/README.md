@@ -16,3 +16,11 @@ Compile and simulate `codes/design.sv` and `codes/testbench.sv` using QuestaSim 
 ![Waveform](waveform.png)
 
 The QuestaSim output confirms `WRITE` and `READ` transactions at addresses `2` (`0xa5`) and `7` (`0x3c`).
+
+---
+
+## Verification & Simulation Notes
+- **What this exercise was meant to do:** Implement and verify **Memory Read/Write Controller Verification (OOP)** in SystemVerilog.
+- **How it was checked:** Compiled and simulated in **Mentor/Siemens QuestaSim**, verifying functional behavior through terminal transcript outputs.
+- **What I learned from simulation results:** Reviewing QuestaSim outputs for **Memory Read/Write Controller Verification (OOP)** confirmed how encapsulation, virtual methods, and dynamic dispatch structure reusable verification components.
+- **Next test case to add:** Extend the class hierarchy with a constrained-random transaction test.

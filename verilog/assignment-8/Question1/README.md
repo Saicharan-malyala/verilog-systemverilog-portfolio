@@ -22,3 +22,11 @@ iverilog -o sim codes/design.v codes/testbench.v && vvp sim
 
 - `rst` is high for the first 10 ns, holding `count[3:0]` at `0`.
 - After `rst` goes low, `count` increments on each rising edge of `clk`: `0, 1, 2, 3, 4, 5, 6, 7, 8, 9`, then wraps to `0` and continues counting.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **MOD-10 Counter** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Inspecting clock-edge transitions for **MOD-10 Counter** on the Vivado waveform verifies synchronous count progression, modulus wrap-around, and reset behavior.
+- **Next test case to add:** Add a mid-count reset/enable-toggle test case to verify count hold and clean recovery.

@@ -27,3 +27,11 @@ vvp sim
 - `10–20 ns`: `sub = 0`, `a = f` (15), `b = 1` -> `result = 0`, `cout = 1` (overflow/carry).
 - `20–30 ns`: `sub = 1`, `a = 2`, `b = 5` -> `result = d` (-3 in two's complement), `cout = 0`.
 - `30–40 ns`: `sub = 1`, `a = 3`, `b = 9` -> `result = a` (-6 in two's complement), `cout = 0`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 1: 4-bit Adder/Subtractor** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Tracing all input combinations for **Question 1: 4-bit Adder/Subtractor** on the Vivado waveform confirms expected combinational logic propagation and truth-table accuracy with zero X/Z states.
+- **Next test case to add:** Add exhaustive truth-table self-checks in the testbench to flag any output mismatch automatically.

@@ -14,3 +14,11 @@
 | Question4 | 4-Bit Left and Right Shift Operators | [Question4](Question4/README.md) |
 | Question5 | Logical Equality (==) vs Case Equality (===) | [Question5](Question5/README.md) |
 | Question6 | 4-Bit Relational Comparator (>, <, ==) | [Question6](Question6/README.md) |
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Assignment 1 — Dataflow Modeling & Operators** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Tracing all input combinations for **Assignment 1 — Dataflow Modeling & Operators** on the Vivado waveform confirms expected combinational logic propagation and truth-table accuracy with zero X/Z states.
+- **Next test case to add:** Add exhaustive truth-table self-checks in the testbench to flag any output mismatch automatically.

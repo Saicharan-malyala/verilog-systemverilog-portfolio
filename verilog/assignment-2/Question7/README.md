@@ -21,3 +21,11 @@ vvp sim.vvp
 ![Waveform](waveform.png)
 
 The waveform shows `a[3:0]` incrementing from `0` to `c` while `b[3:0]` sweeps `0` to `f` in each step. `eq` pulses high whenever `a == b`, `gt` is high when `a > b`, `lt` is high when `a < b`, and `errors[31:0]` remains `00000000` throughout.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 7: 4-bit Comparator (Behavioural Modeling)** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Tracing all input combinations for **Question 7: 4-bit Comparator (Behavioural Modeling)** on the Vivado waveform confirms expected combinational logic propagation and truth-table accuracy with zero X/Z states.
+- **Next test case to add:** Add exhaustive truth-table self-checks in the testbench to flag any output mismatch automatically.

@@ -16,3 +16,11 @@ Compile and simulate `codes/design.sv` using QuestaSim (`vlog codes/design.sv &&
 ![Waveform](waveform.png)
 
 The QuestaSim output shows defaults `xxxx` / `0000` and updated `10x1` / `1001` (`X` converts to `0` in 2-state `bit`).
+
+---
+
+## Verification & Simulation Notes
+- **What this exercise was meant to do:** Implement and verify **2-State vs. 4-State Data Types** in SystemVerilog.
+- **How it was checked:** Compiled and simulated in **Mentor/Siemens QuestaSim**, verifying functional behavior through terminal transcript outputs.
+- **What I learned from simulation results:** Reviewing QuestaSim transcript outputs for **2-State vs. 4-State Data Types** confirmed 2-state vs. 4-state behavior, packed/unpacked memory layout, and type-casting rules.
+- **Next test case to add:** Add automated self-checking assertions for boundary values and X-propagation.

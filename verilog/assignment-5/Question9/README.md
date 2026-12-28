@@ -26,3 +26,11 @@ vvp sim
 - `35 ns`: `t = 0` -> `q` holds `0`.
 - `45 ns`: `t = 1` -> `q` toggles `0 -> 1`.
 - `55 ns`: `t = 0` -> `q` holds `1`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 9: T Flip-Flop** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **Question 9: T Flip-Flop** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

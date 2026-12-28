@@ -18,3 +18,11 @@ Compile and simulate `codes/design.v` and `codes/testbench.v` using Vivado Simul
 ![Waveform](waveform.png)
 
 The waveform shows `rst` clearing `q` to `00000000`, `load` loading `10100101`, and subsequent clock edges shifting `serial_in` into `q[7]` while `serial_out` reflects `q[0]`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 6: 8-bit Shift Register with Load (`sft8`)** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **Question 6: 8-bit Shift Register with Load (`sft8`)** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

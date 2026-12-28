@@ -16,3 +16,11 @@ Compile and simulate `codes/design.v` and `codes/testbench.v` using Vivado Simul
 ![Waveform](waveform.png)
 
 The waveform shows all 8 input combinations and the resulting `Sum`, `Cout`, `Difference`, and `Bout` signals.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Full Adder and Full Subtractor (Dataflow)** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Tracing all input combinations for **Full Adder and Full Subtractor (Dataflow)** on the Vivado waveform confirms expected combinational logic propagation and truth-table accuracy with zero X/Z states.
+- **Next test case to add:** Add exhaustive truth-table self-checks in the testbench to flag any output mismatch automatically.

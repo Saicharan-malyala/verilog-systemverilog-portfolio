@@ -23,3 +23,11 @@ vvp sim
 
 - `0–100 ns`: `bcd` increments from `0` to `9` every `10 ns`, and `seg[6:0]` outputs the corresponding 7-segment encoding (`1111110`, `0110000`, `1101101`, `1111001`, `0110011`, `1011011`, `1011111`, `1110000`, `1111111`, `1111011`).
 - `100–110 ns`: `bcd = c` (12), triggering the `default` branch so `seg[6:0]` becomes `0000000`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 2: BCD to 7-Segment Decoder** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Tracing all input combinations for **Question 2: BCD to 7-Segment Decoder** on the Vivado waveform confirms expected combinational logic propagation and truth-table accuracy with zero X/Z states.
+- **Next test case to add:** Add exhaustive truth-table self-checks in the testbench to flag any output mismatch automatically.

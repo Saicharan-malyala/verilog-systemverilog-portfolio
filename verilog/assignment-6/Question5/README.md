@@ -24,3 +24,11 @@ vvp sim.out
 - At `0 ns`, `en = 1, s = 0, r = 1` resets `q` to `0`; at `10 ns`, `s = 1, r = 0` sets `q` to `1`.
 - From `20 ns` to `40 ns`, `en = 0`, so `q` remains `1` despite `r = 1` and `s = 1` transitions.
 - At `50 ns` (`en = 1, r = 1`), `q` resets to `0`, and at `90 ns` (`en = 1, s = 1, r = 0`), `q` sets back to `1`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 5: Gated SR Latch** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **Question 5: Gated SR Latch** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

@@ -21,3 +21,11 @@ vvp sim
 ![Waveform](waveform.png)
 
 - `q` tracks `d` at each rising edge of `clk` (`5, 15, 25, 35, 45, 55, 65 ns`), remaining constant between rising edges.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 8: D Flip-Flop** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **Question 8: D Flip-Flop** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

@@ -16,3 +16,11 @@ Compile and simulate `codes/design.sv` using QuestaSim (`vlog codes/design.sv &&
 ![Waveform](waveform.png)
 
 The QuestaSim output shows 3 sequential Red -> Green -> Yellow cycles.
+
+---
+
+## Verification & Simulation Notes
+- **What this exercise was meant to do:** Implement and verify **Event-Based Signal Synchronization** in SystemVerilog.
+- **How it was checked:** Compiled and simulated in **Mentor/Siemens QuestaSim**, verifying functional behavior through terminal transcript outputs.
+- **What I learned from simulation results:** Tracing QuestaSim execution order for **Event-Based Signal Synchronization** confirmed how parallel threads, mailboxes, and semaphores prevent race conditions and synchronize producer-consumer flows.
+- **Next test case to add:** Add a timeout watchdog check to detect deadlocks under contention.

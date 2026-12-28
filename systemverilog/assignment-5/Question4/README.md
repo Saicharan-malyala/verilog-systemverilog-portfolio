@@ -16,3 +16,11 @@ Compile and simulate `codes/design.sv` using QuestaSim (`vlog codes/design.sv &&
 ![Waveform](waveform.png)
 
 The QuestaSim output shows `@(signal_change)` detecting 2 triggers and `wait(signal_change.triggered)` detecting 1 at `T=5`.
+
+---
+
+## Verification & Simulation Notes
+- **What this exercise was meant to do:** Implement and verify **Event Triggered State vs. Persistent Triggering** in SystemVerilog.
+- **How it was checked:** Compiled and simulated in **Mentor/Siemens QuestaSim**, verifying functional behavior through terminal transcript outputs.
+- **What I learned from simulation results:** Tracing QuestaSim execution order for **Event Triggered State vs. Persistent Triggering** confirmed how parallel threads, mailboxes, and semaphores prevent race conditions and synchronize producer-consumer flows.
+- **Next test case to add:** Add a timeout watchdog check to detect deadlocks under contention.

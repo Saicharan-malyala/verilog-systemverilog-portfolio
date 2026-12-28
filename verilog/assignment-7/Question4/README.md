@@ -23,3 +23,11 @@ vvp sim.out
 
 - Serial bits `1, 0, 1, 1` are driven on `sin` starting at `12 ns`.
 - `sout` outputs the same `1, 0, 1, 1` sequence delayed by 4 clock edges (appearing between `45 ns` and `85 ns`).
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 4: 4-bit SISO Shift Register** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **Question 4: 4-bit SISO Shift Register** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

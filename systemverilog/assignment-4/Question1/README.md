@@ -16,3 +16,11 @@ Compile and simulate `codes/design.sv` using QuestaSim (`vlog codes/design.sv &&
 ![Waveform](waveform.png)
 
 The QuestaSim output shows all 5 randomized bytes (`b6`, `2b`, `c3`, `1e`, `e4`) driven and sampled with `TEST DONE at 25`.
+
+---
+
+## Verification & Simulation Notes
+- **What this exercise was meant to do:** Implement and verify **Generator-Driver-Monitor with Mailboxes, Semaphore & Events** in SystemVerilog.
+- **How it was checked:** Compiled and simulated in **Mentor/Siemens QuestaSim**, verifying functional behavior through terminal transcript outputs.
+- **What I learned from simulation results:** Tracing QuestaSim execution order for **Generator-Driver-Monitor with Mailboxes, Semaphore & Events** confirmed how parallel threads, mailboxes, and semaphores prevent race conditions and synchronize producer-consumer flows.
+- **Next test case to add:** Add a timeout watchdog check to detect deadlocks under contention.

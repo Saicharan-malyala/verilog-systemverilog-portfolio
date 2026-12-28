@@ -15,3 +15,11 @@ This folder contains Verilog HDL implementations, testbenches, and simulation wa
 | Question 7 | JK Flip-Flop | Behavioural | [Question7](Question7/README.md) |
 | Question 8 | D Flip-Flop | Behavioural | [Question8](Question8/README.md) |
 | Question 9 | T Flip-Flop | Behavioural | [Question9](Question9/README.md) |
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Assignment 5: Switch-Level Gates & Flip-Flops** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **Assignment 5: Switch-Level Gates & Flip-Flops** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

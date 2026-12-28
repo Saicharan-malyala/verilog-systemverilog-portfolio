@@ -21,3 +21,11 @@ vvp sim.vvp
 ![Waveform](waveform.png)
 
 The waveform verifies all 8 input combinations from 0 to 80 ns: `sum` is high when an odd number of inputs are `1`, and `cout` is high when at least two inputs are `1`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 4: Full Adder (Behavioural Modeling)** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Tracing all input combinations for **Question 4: Full Adder (Behavioural Modeling)** on the Vivado waveform confirms expected combinational logic propagation and truth-table accuracy with zero X/Z states.
+- **Next test case to add:** Add exhaustive truth-table self-checks in the testbench to flag any output mismatch automatically.

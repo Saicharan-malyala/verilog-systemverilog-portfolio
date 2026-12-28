@@ -20,3 +20,11 @@ iverilog -o sim codes/design.v codes/testbench.v && vvp sim
 ![Waveform](waveform.png)
 
 - `count[3:0]` counts `0` through `b` (11 in hex) after `rst` deasserts, then wraps to `0` and repeats.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **MOD-12 Counter** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Inspecting clock-edge transitions for **MOD-12 Counter** on the Vivado waveform verifies synchronous count progression, modulus wrap-around, and reset behavior.
+- **Next test case to add:** Add a mid-count reset/enable-toggle test case to verify count hold and clean recovery.

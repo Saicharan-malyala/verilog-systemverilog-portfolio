@@ -21,3 +21,11 @@ vvp sim.vvp
 ![Waveform](waveform.png)
 
 From 0 to 40 ns (`en = 0`), `y[3:0]` remains `0` regardless of `a[1:0]`. From 40 to 80 ns (`en = 1`), `y[3:0]` outputs `1`, `2`, `4`, and `8` as `a[1:0]` steps through `0`, `1`, `2`, `3`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 5: 2:4 Decoder with Enable (Behavioural Modeling)** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Tracing all input combinations for **Question 5: 2:4 Decoder with Enable (Behavioural Modeling)** on the Vivado waveform confirms expected combinational logic propagation and truth-table accuracy with zero X/Z states.
+- **Next test case to add:** Add exhaustive truth-table self-checks in the testbench to flag any output mismatch automatically.

@@ -16,3 +16,11 @@ Compile and simulate `codes/design.sv` using QuestaSim (`vlog codes/design.sv &&
 ![Waveform](waveform.png)
 
 The QuestaSim output logs all 10 transactions (`normal` vs `HEAVY`) and finishes at `T=116`.
+
+---
+
+## Verification & Simulation Notes
+- **What this exercise was meant to do:** Implement and verify **Vehicle Sensor & Controller using Mailbox** in SystemVerilog.
+- **How it was checked:** Compiled and simulated in **Mentor/Siemens QuestaSim**, verifying functional behavior through terminal transcript outputs.
+- **What I learned from simulation results:** Reviewing QuestaSim outputs for **Vehicle Sensor & Controller using Mailbox** confirmed how encapsulation, virtual methods, and dynamic dispatch structure reusable verification components.
+- **Next test case to add:** Extend the class hierarchy with a constrained-random transaction test.

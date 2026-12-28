@@ -21,3 +21,11 @@ vvp sim.vvp
 ![Waveform](waveform.png)
 
 The waveform displays inputs `a` and `b` stepping through `00` (0–10 ns), `01` (10–20 ns), `10` (20–30 ns), and `11` (30–40 ns), with all seven gate outputs (`and_out`, `or_out`, `not_out`, `nand_out`, `nor_out`, `xor_out`, `xnor_out`) updating immediately to match their truth tables.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 1: Basic Logic Gates (Behavioural Modeling)** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Tracing all input combinations for **Question 1: Basic Logic Gates (Behavioural Modeling)** on the Vivado waveform confirms expected combinational logic propagation and truth-table accuracy with zero X/Z states.
+- **Next test case to add:** Add exhaustive truth-table self-checks in the testbench to flag any output mismatch automatically.

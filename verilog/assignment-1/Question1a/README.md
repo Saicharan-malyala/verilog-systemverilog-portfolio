@@ -16,3 +16,11 @@ Compile and simulate `codes/design.v` and `codes/testbench.v` using Vivado Simul
 ![Waveform](waveform.png)
 
 The waveform shows `i0=0, i1=1, i2=0, i3=1` and `s1, s0` stepping through `00, 01, 10, 11`, producing `y = 0, 1, 0, 1`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **4:1 Multiplexer (Dataflow)** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Tracing all input combinations for **4:1 Multiplexer (Dataflow)** on the Vivado waveform confirms expected combinational logic propagation and truth-table accuracy with zero X/Z states.
+- **Next test case to add:** Add exhaustive truth-table self-checks in the testbench to flag any output mismatch automatically.

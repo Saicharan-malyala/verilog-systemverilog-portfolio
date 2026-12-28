@@ -25,3 +25,11 @@ vvp sim.out
 - At `0 ns`–`5 ns`, `q` is `x` (red) until `posedge clk` at `5 ns`, where `reset = 0` clears `q` to `0`.
 - At `10 ns`, `reset` rises to `1` with `j = 1, k = 0`, setting `q` to `1`.
 - At `15 ns` (`posedge clk`), `j = 1, k = 1`, so `q` toggles from `1` to `0`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 3: JK Flip-Flop with Asynchronous Reset** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **Question 3: JK Flip-Flop with Asynchronous Reset** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

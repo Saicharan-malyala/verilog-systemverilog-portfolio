@@ -18,3 +18,11 @@ Compile and simulate `codes/design.sv` using QuestaSim (`vlog codes/design.sv &&
 ![Waveform 2](waveform_2.png)
 
 The first output shows compiler warning `vlog-8386` for direct integer assignment; the second shows `YELLOW (1)` and empty name for out-of-bounds `3`.
+
+---
+
+## Verification & Simulation Notes
+- **What this exercise was meant to do:** Implement and verify **Strict Enum Type Rules & Casting** in SystemVerilog.
+- **How it was checked:** Compiled and simulated in **Mentor/Siemens QuestaSim**, verifying functional behavior through terminal transcript outputs.
+- **What I learned from simulation results:** Reviewing QuestaSim transcript outputs for **Strict Enum Type Rules & Casting** confirmed 2-state vs. 4-state behavior, packed/unpacked memory layout, and type-casting rules.
+- **Next test case to add:** Add automated self-checking assertions for boundary values and X-propagation.

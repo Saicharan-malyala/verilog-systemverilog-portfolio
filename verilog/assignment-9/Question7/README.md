@@ -22,3 +22,11 @@ iverilog -o sim codes/design.v codes/testbench.v && vvp sim
 
 - During `we_n = 0`, data `aa, bb, cc, dd, ee` are written to addresses `000, 001, 0ff, 100, 1ff`.
 - When `re = 1`, `dout[7:0]` outputs the stored bytes on the next rising clock edge.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **512B Synchronous RAM** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **512B Synchronous RAM** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

@@ -16,3 +16,11 @@ Compile and simulate `codes/design.sv` and `codes/testbench.sv` using QuestaSim 
 ![Waveform](waveform.png)
 
 The QuestaSim console output shows all 16 randomized addition tests passing.
+
+---
+
+## Verification & Simulation Notes
+- **What this exercise was meant to do:** Implement and verify **4-bit Adder using Interface** in SystemVerilog.
+- **How it was checked:** Compiled and simulated in **Mentor/Siemens QuestaSim**, verifying functional behavior through terminal transcript outputs.
+- **What I learned from simulation results:** Inspecting the QuestaSim transcript for **4-bit Adder using Interface** confirmed how modport directions and clocking-block skews synchronize testbench-to-DUT signal sampling.
+- **Next test case to add:** Add a negative test driving conflicting directions or checking skew boundaries.

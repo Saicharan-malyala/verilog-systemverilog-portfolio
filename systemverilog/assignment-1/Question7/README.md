@@ -16,3 +16,11 @@ Compile and simulate `codes/design.sv` using QuestaSim (`vlog codes/design.sv &&
 ![Waveform](waveform.png)
 
 The QuestaSim output lists all 5 states from `0 (IDLE)` to `4 (EOP)`.
+
+---
+
+## Verification & Simulation Notes
+- **What this exercise was meant to do:** Implement and verify **Enum Methods & FSM Sequence Looper** in SystemVerilog.
+- **How it was checked:** Compiled and simulated in **Mentor/Siemens QuestaSim**, verifying functional behavior through terminal transcript outputs.
+- **What I learned from simulation results:** Reviewing QuestaSim outputs for **Enum Methods & FSM Sequence Looper** confirmed how encapsulation, virtual methods, and dynamic dispatch structure reusable verification components.
+- **Next test case to add:** Extend the class hierarchy with a constrained-random transaction test.

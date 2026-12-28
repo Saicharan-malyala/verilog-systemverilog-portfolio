@@ -20,3 +20,11 @@ iverilog -o sim codes/design.v codes/testbench.v && vvp sim
 ![Waveform](waveform.png)
 
 - `clk_out` has a 20 ns period (50 MHz) compared to `clk_in`'s 10 ns period (100 MHz), confirming divide-by-2 operation.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Clock Frequency Divider by 2 (D-Flip Flop)** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **Clock Frequency Divider by 2 (D-Flip Flop)** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

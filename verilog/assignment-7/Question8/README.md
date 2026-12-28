@@ -23,3 +23,11 @@ vvp sim.out
 
 - `q[3:0]` starts at `1` (`0001`) while `rst = 1`.
 - After `rst` drops at `12 ns`, `q[3:0]` cycles through `1, 2, 4, 8, 1, 2, 4, 8, 1, 2` on consecutive rising clock edges.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 8: 4-bit Ring Counter** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Inspecting clock-edge transitions for **Question 8: 4-bit Ring Counter** on the Vivado waveform verifies synchronous count progression, modulus wrap-around, and reset behavior.
+- **Next test case to add:** Add a mid-count reset/enable-toggle test case to verify count hold and clean recovery.

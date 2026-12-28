@@ -11,3 +11,11 @@ This directory contains solutions for all 7 questions from **Verilog HDL Lab Ass
 | Question 5 | 2:4 Decoder with Enable | [Question5](Question5/README.md) |
 | Question 6 | 4:1 Multiplexer | [Question6](Question6/README.md) |
 | Question 7 | 4-bit Comparator | [Question7](Question7/README.md) |
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Assignment 2: Behavioural Modeling in Verilog HDL** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Tracing all input combinations for **Assignment 2: Behavioural Modeling in Verilog HDL** on the Vivado waveform confirms expected combinational logic propagation and truth-table accuracy with zero X/Z states.
+- **Next test case to add:** Add exhaustive truth-table self-checks in the testbench to flag any output mismatch automatically.

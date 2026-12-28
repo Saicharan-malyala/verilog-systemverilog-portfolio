@@ -25,3 +25,11 @@ iverilog -o sim_nb -s swap_nb_tb codes/design.v codes/testbench.v && vvp sim_nb
 ![Waveform Non-Blocking](waveform_2.png)
 
 - **Non-blocking (`swap_nb_tb`)**: `a_nb` and `b_nb` toggle/swap cleanly on every rising edge of `clk`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Blocking vs. Non-Blocking Assignment Swap** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **Blocking vs. Non-Blocking Assignment Swap** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.

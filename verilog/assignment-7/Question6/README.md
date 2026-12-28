@@ -23,3 +23,11 @@ vvp sim.out
 
 - `pin = 4'b1011` (`b`) is loaded when `load = 1` at `12 ns`–`22 ns`, and `sout` shifts out `1, 0, 1, 1` over the next clock cycles.
 - `pin = 4'b0101` (`5`) is loaded when `load = 1` at `72 ns`–`82 ns`, and `sout` shifts out `0, 1, 0, 1`.
+
+---
+
+## Verification & Timing-Diagram Notes
+- **What the circuit was meant to do:** Implement and verify **Question 6: 4-bit PISO Shift Register** in Verilog HDL.
+- **How it was checked:** Simulated with a dedicated testbench in **Xilinx Vivado XSim** and verified by inspecting signal transitions in the captured timing diagram (waveform.png).
+- **What I learned from the timing diagram:** Checking clock/enable edges on the Vivado waveform for **Question 6: 4-bit PISO Shift Register** confirms proper sequential state updates, reset precedence, and zero unintended race conditions.
+- **Next test case to add:** Add a glitch/reset-during-active-enable test case with self-checking assertions.
